@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Georgia', Cambria, 'Times New Roman', serif;
+    --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FAF8F5;
+    color: #2D241E;
+  }
+}
+
+/* Authentic Bulgarian Shevitsa (traditional geometric embroidery border) */
+.shevitsa-border {
+  background-image: repeating-linear-gradient(
+    45deg,
+    #B33927 0,
+    #B33927 6px,
+    #FAF7F2 6px,
+    #FAF7F2 10px,
+    #1F4D36 10px,
+    #1F4D36 16px,
+    #FAF7F2 16px,
+    #FAF7F2 20px,
+    #D99B26 20px,
+    #D99B26 24px,
+    #FAF7F2 24px,
+    #FAF7F2 28px
+  );
+  height: 6px;
+}
+
+.shevitsa-subtle {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #B33927 0,
+    #B33927 8px,
+    #FAF7F2 8px,
+    #FAF7F2 12px,
+    #D99B26 12px,
+    #D99B26 16px,
+    #FAF7F2 16px,
+    #FAF7F2 20px
+  );
+  height: 4px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F2ECE1;
+}
+::-webkit-scrollbar-thumb {
+  background: #D1C2AD;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B33927;
+}
