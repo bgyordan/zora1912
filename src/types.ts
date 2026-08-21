@@ -66,8 +66,12 @@ export interface OfficialDocument {
   category: 'report' | 'statute' | 'program' | 'financial';
   fileSize: string;
   docNumber?: string;
+  fileUrl?: string;
+  fileName?: string;
   descriptionBg: string;
   descriptionEn: string;
+  contentSummaryBg?: string[];
+  contentSummaryEn?: string[];
 }
 
 export interface CulturalEvent {
