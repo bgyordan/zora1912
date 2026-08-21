@@ -17,13 +17,15 @@ import {
   FileText,
   Compass,
   Home,
+  Sun,
+  Moon,
 } from 'lucide-react';
 import { Language } from '../types';
 import { CHITALISHTE_INFO } from '../data/chitalishteData';
 import { useApp } from '../context/LanguageContext';
 
 export const Navbar: React.FC = () => {
-  const { lang, setLang, openJoinModal } = useApp();
+  const { lang, setLang, theme, toggleTheme, openJoinModal } = useApp();
   const pathname = usePathname();
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -70,7 +72,7 @@ export const Navbar: React.FC = () => {
             </span>
           </div>
 
-          <div className="flex items-center gap-4 flex-wrap ml-auto">
+          <div className="flex items-center gap-3 sm:gap-4 flex-wrap ml-auto">
             <a
               href={`tel:${CHITALISHTE_INFO.phone1}`}
               className="inline-flex items-center gap-1.5 text-[#E8DFD5] hover:text-[#D99B26] transition-colors"
@@ -86,8 +88,30 @@ export const Navbar: React.FC = () => {
               <span>{CHITALISHTE_INFO.email}</span>
             </a>
 
+            {/* Dark / Light Theme Toggle */}
+            <button
+              type="button"
+              id="theme-toggle-btn"
+              onClick={toggleTheme}
+              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-[#2D231E] hover:bg-[#3D302A] border border-[#4A3C34] text-[#E8DFD5] hover:text-[#D99B26] transition-all text-xs font-medium"
+              title={theme === 'dark' ? (lang === 'bg' ? 'Превключи на светла тема' : 'Switch to Light mode') : (lang === 'bg' ? 'Превключи на тъмна тема' : 'Switch to Dark mode')}
+              aria-label="Toggle theme"
+            >
+              {theme === 'dark' ? (
+                <>
+                  <Sun className="w-3.5 h-3.5 text-[#E5A93C]" />
+                  <span className="hidden xs:inline">{lang === 'bg' ? 'Светла' : 'Light'}</span>
+                </>
+              ) : (
+                <>
+                  <Moon className="w-3.5 h-3.5 text-[#D99B26]" />
+                  <span className="hidden xs:inline">{lang === 'bg' ? 'Тъмна' : 'Dark'}</span>
+                </>
+              )}
+            </button>
+
             {/* Language Switcher */}
-            <div className="inline-flex items-center bg-[#2D231E] rounded border border-[#4A3C34] p-0.5 ml-2">
+            <div className="inline-flex items-center bg-[#2D231E] rounded border border-[#4A3C34] p-0.5">
               <button
                 type="button"
                 id="lang-bg-btn"
@@ -122,22 +146,22 @@ export const Navbar: React.FC = () => {
 
       {/* Main Navbar */}
       <nav
-        className={`w-full bg-[#FAF8F5]/95 backdrop-blur-md border-b border-[#E8DFC8] transition-shadow duration-200 ${
-          isScrolled ? 'shadow-md' : ''
+        className={`w-full bg-[#FAF8F5]/95 dark:bg-[#1A1412]/95 backdrop-blur-md border-b border-[#E8DFC8] dark:border-[#33261F] transition-colors duration-200 ${
+          isScrolled ? 'shadow-md dark:shadow-[#000000]/40' : ''
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-20">
             {/* Logo and Emblem */}
             <Link href="/" className="flex items-center gap-3.5 group">
-              <div className="w-12 h-12 rounded-lg bg-[#8B1E13] border-2 border-[#D99B26] flex items-center justify-center text-white shadow-sm flex-shrink-0 group-hover:scale-105 transition-transform">
+              <div className="w-12 h-12 rounded-lg bg-[#8B1E13] dark:bg-[#9E2317] border-2 border-[#D99B26] flex items-center justify-center text-white shadow-sm flex-shrink-0 group-hover:scale-105 transition-transform">
                 <span className="font-serif font-bold text-lg text-[#FDE3A7] tracking-wider">1912</span>
               </div>
               <div className="flex flex-col">
-                <span className="font-serif text-lg sm:text-xl font-bold text-[#2D241E] leading-tight group-hover:text-[#8B1E13] transition-colors">
+                <span className="font-serif text-lg sm:text-xl font-bold text-[#2D241E] dark:text-[#F2ECE4] leading-tight group-hover:text-[#8B1E13] dark:group-hover:text-[#E5A93C] transition-colors">
                   {lang === 'bg' ? 'НЧ „Зора-1912“' : 'CC "Zora-1912"'}
                 </span>
-                <span className="text-xs font-medium text-[#7A695B]">
+                <span className="text-xs font-medium text-[#7A695B] dark:text-[#A8988B]">
                   {lang === 'bg' ? 'с. Чернево • Община Суворово' : 'Chernevo Village • Suvorovo'}
                 </span>
               </div>
@@ -154,11 +178,11 @@ export const Navbar: React.FC = () => {
                     href={link.href}
                     className={`px-2.5 py-2 rounded-md text-sm font-medium transition-colors inline-flex items-center gap-1.5 ${
                       active
-                        ? 'bg-[#8B1E13] text-white shadow-sm'
-                        : 'text-[#4A3D33] hover:text-[#8B1E13] hover:bg-[#F0EAE1]'
+                        ? 'bg-[#8B1E13] dark:bg-[#9E2317] text-white shadow-sm'
+                        : 'text-[#4A3D33] dark:text-[#D5C7B8] hover:text-[#8B1E13] dark:hover:text-[#F2ECE4] hover:bg-[#F0EAE1] dark:hover:bg-[#2A1F1B]'
                     }`}
                   >
-                    <IconComponent className={`w-4 h-4 ${active ? 'text-[#FDE3A7]' : 'text-[#8B1E13]'}`} />
+                    <IconComponent className={`w-4 h-4 ${active ? 'text-[#FDE3A7]' : 'text-[#8B1E13] dark:text-[#D99B26]'}`} />
                     <span>{lang === 'bg' ? link.labelBg : link.labelEn}</span>
                   </Link>
                 );
@@ -174,13 +198,22 @@ export const Navbar: React.FC = () => {
               </button>
             </div>
 
-            {/* Mobile menu button */}
-            <div className="flex items-center lg:hidden">
+            {/* Mobile menu and mobile theme toggle */}
+            <div className="flex items-center gap-2 lg:hidden">
+              <button
+                type="button"
+                onClick={toggleTheme}
+                className="p-2 rounded-md text-[#4A3D33] dark:text-[#D5C7B8] hover:bg-[#EFE9DD] dark:hover:bg-[#2A1F1B] focus:outline-none"
+                aria-label="Toggle theme"
+              >
+                {theme === 'dark' ? <Sun className="w-5 h-5 text-[#E5A93C]" /> : <Moon className="w-5 h-5 text-[#8B1E13]" />}
+              </button>
+
               <button
                 type="button"
                 id="mobile-menu-toggle"
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                className="p-2 rounded-md text-[#4A3D33] hover:text-[#8B1E13] hover:bg-[#EFE9DD] focus:outline-none"
+                className="p-2 rounded-md text-[#4A3D33] dark:text-[#D5C7B8] hover:text-[#8B1E13] dark:hover:text-[#F2ECE4] hover:bg-[#EFE9DD] dark:hover:bg-[#2A1F1B] focus:outline-none"
                 aria-label="Toggle menu"
               >
                 {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -191,7 +224,7 @@ export const Navbar: React.FC = () => {
 
         {/* Mobile Navigation Drawer */}
         {mobileMenuOpen && (
-          <div className="lg:hidden border-t border-[#E8DFC8] bg-[#FAF8F5] px-4 pt-2 pb-6 space-y-1 shadow-lg">
+          <div className="lg:hidden border-t border-[#E8DFC8] dark:border-[#33261F] bg-[#FAF8F5] dark:bg-[#1A1412] px-4 pt-2 pb-6 space-y-1 shadow-lg">
             {navLinks.map((link) => {
               const IconComponent = link.icon;
               const active = isActive(link.href);
@@ -203,10 +236,10 @@ export const Navbar: React.FC = () => {
                   className={`flex items-center gap-3 px-3 py-2.5 rounded-md text-base font-medium transition-colors ${
                     active
                       ? 'bg-[#8B1E13] text-white'
-                      : 'text-[#3A2E26] hover:bg-[#EFE9DD] hover:text-[#8B1E13]'
+                      : 'text-[#3A2E26] dark:text-[#D5C7B8] hover:bg-[#EFE9DD] dark:hover:bg-[#2A1F1B] hover:text-[#8B1E13] dark:hover:text-[#F2ECE4]'
                   }`}
                 >
-                  <IconComponent className={`w-5 h-5 ${active ? 'text-[#FDE3A7]' : 'text-[#8B1E13]'}`} />
+                  <IconComponent className={`w-5 h-5 ${active ? 'text-[#FDE3A7]' : 'text-[#8B1E13] dark:text-[#D99B26]'}`} />
                   <span>{lang === 'bg' ? link.labelBg : link.labelEn}</span>
                 </Link>
               );

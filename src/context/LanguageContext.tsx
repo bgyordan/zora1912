@@ -4,9 +4,14 @@ import React, { createContext, useContext, useState, useEffect } from 'react';
 import { Language, OfficialDocument } from '../types';
 import { JoinModal, DocumentModal } from '../components/Modals';
 
+export type ThemeMode = 'light' | 'dark';
+
 interface AppContextType {
   lang: Language;
   setLang: (lang: Language) => void;
+  theme: ThemeMode;
+  setTheme: (theme: ThemeMode) => void;
+  toggleTheme: () => void;
   openJoinModal: (ensembleName?: string) => void;
   closeJoinModal: () => void;
   openDocModal: (doc: OfficialDocument) => void;
@@ -17,20 +22,51 @@ const AppContext = createContext<AppContextType | undefined>(undefined);
 
 export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [lang, setLangState] = useState<Language>('bg');
+  const [theme, setThemeState] = useState<ThemeMode>('light');
   const [joinModalOpen, setJoinModalOpen] = useState(false);
   const [preselectedEnsemble, setPreselectedEnsemble] = useState<string | undefined>(undefined);
   const [selectedDoc, setSelectedDoc] = useState<OfficialDocument | null>(null);
 
   useEffect(() => {
-    const saved = localStorage.getItem('chitalishte_lang') as Language;
-    if (saved === 'bg' || saved === 'en') {
-      setLangState(saved);
+    // Language init
+    const savedLang = localStorage.getItem('chitalishte_lang') as Language;
+    if (savedLang === 'bg' || savedLang === 'en') {
+      setLangState(savedLang);
+    }
+
+    // Theme init
+    const savedTheme = localStorage.getItem('chitalishte_theme') as ThemeMode;
+    if (savedTheme === 'light' || savedTheme === 'dark') {
+      setThemeState(savedTheme);
+      if (savedTheme === 'dark') {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      setThemeState('dark');
+      document.documentElement.classList.add('dark');
     }
   }, []);
 
   const setLang = (newLang: Language) => {
     setLangState(newLang);
     localStorage.setItem('chitalishte_lang', newLang);
+  };
+
+  const setTheme = (newTheme: ThemeMode) => {
+    setThemeState(newTheme);
+    localStorage.setItem('chitalishte_theme', newTheme);
+    if (newTheme === 'dark') {
+      document.documentElement.classList.add('dark');
+    } else {
+      document.documentElement.classList.remove('dark');
+    }
+  };
+
+  const toggleTheme = () => {
+    const next = theme === 'light' ? 'dark' : 'light';
+    setTheme(next);
   };
 
   const openJoinModal = (ensembleName?: string) => {
@@ -56,6 +92,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       value={{
         lang,
         setLang,
+        theme,
+        setTheme,
+        toggleTheme,
         openJoinModal,
         closeJoinModal,
         openDocModal,

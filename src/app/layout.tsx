@@ -29,13 +29,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="bg" className="scroll-smooth">
+    <html lang="bg" className="scroll-smooth" suppressHydrationWarning>
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" href="/favicon.ico" sizes="any" />
       </head>
-      <body className="bg-[#FAF8F5] text-[#2D241E] antialiased min-h-screen flex flex-col selection:bg-[#B33927] selection:text-white">
+      <body className="bg-[#FAF8F5] dark:bg-[#15100E] text-[#2D241E] dark:text-[#EAE2D8] antialiased min-h-screen flex flex-col selection:bg-[#B33927] selection:text-white transition-colors duration-200">
         <ClientLayout>{children}</ClientLayout>
       </body>
     </html>

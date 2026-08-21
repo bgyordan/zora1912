@@ -16,7 +16,7 @@ import {
 } from 'lucide-react';
 import { HeroSection } from '../components/HeroSection';
 import { useApp } from '../context/LanguageContext';
-import { CHITALISHTE_INFO, LIVING_CUSTOMS, ENSEMBLES_DATA } from '../data/chitalishteData';
+import { LIVING_CUSTOMS, ENSEMBLES_DATA } from '../data/chitalishteData';
 
 export default function HomePage() {
   const { lang, openJoinModal } = useApp();
@@ -121,24 +121,24 @@ export default function HomePage() {
   ];
 
   return (
-    <div>
+    <div className="transition-colors duration-200">
       {/* Hero Section */}
       <HeroSection lang={lang} onOpenJoinModal={() => openJoinModal()} />
 
       {/* Institutional Banner */}
-      <section className="bg-[#FAF4EB] border-y border-[#E6DCCF] py-6 px-4">
+      <section className="bg-[#FAF4EB] dark:bg-[#1A1310] border-y border-[#E6DCCF] dark:border-[#33261F] py-6 px-4 transition-colors duration-200">
         <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-6">
           <div className="flex items-center gap-4">
-            <div className="w-12 h-12 rounded-xl bg-[#8B1E13] text-[#FDE3A7] flex items-center justify-center font-serif font-bold text-lg shadow-sm border border-[#D99B26]">
+            <div className="w-12 h-12 rounded-xl bg-[#8B1E13] dark:bg-[#9E2317] text-[#FDE3A7] flex items-center justify-center font-serif font-bold text-lg shadow-sm border border-[#D99B26]">
               1912
             </div>
             <div>
-              <h2 className="font-serif font-bold text-lg text-[#2D241E]">
+              <h2 className="font-serif font-bold text-lg text-[#2D241E] dark:text-[#F7F2EB]">
                 {lang === 'bg'
                   ? 'Официален дигитален портал на НЧ „Зора-1912“ с. Чернево'
                   : 'Official Digital Portal of CC "Zora-1912" Chernevo Village'}
               </h2>
-              <p className="text-xs text-[#7A695B]">
+              <p className="text-xs text-[#7A695B] dark:text-[#BDB0A4]">
                 {lang === 'bg'
                   ? 'Вписано под № 1307 в Регистъра на народните читалища към Министерство на културата на Република България'
                   : 'Registered under No. 1307 in the National Register of Public Chitalishta at the Ministry of Culture'}
@@ -149,7 +149,7 @@ export default function HomePage() {
           <div className="flex items-center gap-3">
             <Link
               href="/dokumenti"
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#2D231E] text-white text-xs font-semibold hover:bg-[#3D302A] transition-colors"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#2D231E] dark:bg-[#281D17] text-white text-xs font-semibold hover:bg-[#3D302A] dark:hover:bg-[#382B23] border border-transparent dark:border-[#4A372C] transition-colors"
             >
               <ShieldCheck className="w-4 h-4 text-[#D99B26]" />
               <span>{lang === 'bg' ? 'Виж регистрация и документи' : 'View Registry & Documents'}</span>
@@ -161,16 +161,16 @@ export default function HomePage() {
       {/* Main Multi-Page Directory Grid */}
       <section className="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F2E8DC] text-[#8B1E13] text-xs font-bold uppercase tracking-wider mb-3">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F2E8DC] dark:bg-[#281D17] text-[#8B1E13] dark:text-[#E5A93C] border border-transparent dark:border-[#4A372C] text-xs font-bold uppercase tracking-wider mb-3">
             <Sparkles className="w-3.5 h-3.5 text-[#D99B26]" />
             <span>{lang === 'bg' ? 'Раздели на уеб портала' : 'Portal Pages & Sections'}</span>
           </div>
-          <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-[#2D241E] mb-4">
+          <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-[#2D241E] dark:text-[#F7F2EB] mb-4">
             {lang === 'bg'
               ? 'Изберете раздел за подробно разглеждане'
               : 'Explore Our Dedicated Pages'}
           </h2>
-          <p className="text-sm sm:text-base text-[#6E5D4F]">
+          <p className="text-sm sm:text-base text-[#6E5D4F] dark:text-[#BDB0A4]">
             {lang === 'bg'
               ? 'Всяка страница съдържа пълната и автентична информация за дейността, фонда, традициите и историята на читалището.'
               : 'Every page features comprehensive, authentic details covering our history, ensembles, customs, library, and community records.'}
@@ -184,7 +184,7 @@ export default function HomePage() {
               <Link
                 key={sec.href}
                 href={sec.href}
-                className="group flex flex-col justify-between bg-white rounded-2xl p-6 border border-[#E5DAC8] hover:border-[#8B1E13] shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
+                className="group flex flex-col justify-between bg-white dark:bg-[#1E1714] rounded-2xl p-6 border border-[#E5DAC8] dark:border-[#382B23] hover:border-[#8B1E13] dark:hover:border-[#D99B26] shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
               >
                 <div>
                   {/* Top bar with icon and badge */}
@@ -192,26 +192,26 @@ export default function HomePage() {
                     <div className={`w-12 h-12 rounded-xl flex items-center justify-center shadow-sm ${sec.color} group-hover:scale-110 transition-transform`}>
                       <IconComp className="w-6 h-6" />
                     </div>
-                    <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-[#F5EEE4] text-[#8B1E13] border border-[#E8DFC8]">
+                    <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-[#F5EEE4] dark:bg-[#281D17] text-[#8B1E13] dark:text-[#E5A93C] border border-[#E8DFC8] dark:border-[#423126]">
                       {sec.badge}
                     </span>
                   </div>
 
                   {/* Title and description */}
-                  <h3 className="font-serif text-lg font-bold text-[#2D241E] group-hover:text-[#8B1E13] transition-colors mb-2">
+                  <h3 className="font-serif text-lg font-bold text-[#2D241E] dark:text-[#F2ECE4] group-hover:text-[#8B1E13] dark:group-hover:text-[#D99B26] transition-colors mb-2">
                     {lang === 'bg' ? sec.titleBg : sec.titleEn}
                   </h3>
-                  <p className="text-xs text-[#6E5D4F] leading-relaxed mb-6">
+                  <p className="text-xs text-[#6E5D4F] dark:text-[#C4B6A9] leading-relaxed mb-6">
                     {lang === 'bg' ? sec.descBg : sec.descEn}
                   </p>
                 </div>
 
                 {/* Bottom link info */}
-                <div className="pt-4 border-t border-[#F0E6D8] flex items-center justify-between text-xs font-semibold">
-                  <span className="text-[#8B1E13]">
+                <div className="pt-4 border-t border-[#F0E6D8] dark:border-[#33261F] flex items-center justify-between text-xs font-semibold">
+                  <span className="text-[#8B1E13] dark:text-[#E5A93C]">
                     {lang === 'bg' ? sec.statBg : sec.statEn}
                   </span>
-                  <span className="inline-flex items-center gap-1 text-[#2D241E] group-hover:text-[#8B1E13] group-hover:translate-x-1 transition-all">
+                  <span className="inline-flex items-center gap-1 text-[#2D241E] dark:text-[#EAE2D8] group-hover:text-[#8B1E13] dark:group-hover:text-[#D99B26] group-hover:translate-x-1 transition-all">
                     <span>{lang === 'bg' ? 'Отвори' : 'Open'}</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </span>
@@ -223,23 +223,23 @@ export default function HomePage() {
       </section>
 
       {/* Quick Showcase Highlights: 5 Ensembles & 11 Customs Teasers */}
-      <section className="bg-[#F6EFE6] py-16 px-4 sm:px-6 lg:px-8 border-t border-[#E8DFC8]">
+      <section className="bg-[#F6EFE6] dark:bg-[#15100E] py-16 px-4 sm:px-6 lg:px-8 border-t border-[#E8DFC8] dark:border-[#33261F] transition-colors duration-200">
         <div className="max-w-7xl mx-auto space-y-12">
           {/* Top block: Traditions preview */}
-          <div className="bg-white rounded-2xl p-6 sm:p-8 border border-[#E5DAC8] shadow-sm">
+          <div className="bg-white dark:bg-[#1E1714] rounded-2xl p-6 sm:p-8 border border-[#E5DAC8] dark:border-[#382B23] shadow-sm">
             <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-6">
               <div>
-                <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#8B1E13] uppercase tracking-wider mb-1">
+                <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#8B1E13] dark:text-[#E5A93C] uppercase tracking-wider mb-1">
                   <Sparkles className="w-3.5 h-3.5 text-[#D99B26]" />
                   <span>{lang === 'bg' ? 'Жива памет' : 'Living Heritage'}</span>
                 </div>
-                <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#2D241E]">
+                <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#2D241E] dark:text-[#F2ECE4]">
                   {lang === 'bg' ? '11 Съхранени автентични обичая в с. Чернево' : '11 Preserved Customs in Chernevo'}
                 </h3>
               </div>
               <Link
                 href="/traditsii"
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#8B1E13] text-white text-xs font-bold hover:bg-[#72170D] transition-colors"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#8B1E13] dark:bg-[#9E2317] text-white text-xs font-bold hover:bg-[#72170D] dark:hover:bg-[#8B1E13] transition-colors"
               >
                 <span>{lang === 'bg' ? 'Виж всички 11 обичая с благословии →' : 'View all 11 customs →'}</span>
               </Link>
@@ -250,15 +250,15 @@ export default function HomePage() {
                 <Link
                   key={t.id}
                   href="/traditsii"
-                  className="p-3 rounded-xl bg-[#FAF8F5] border border-[#EBE1D3] hover:border-[#8B1E13] hover:bg-white transition-all text-center group"
+                  className="p-3 rounded-xl bg-[#FAF8F5] dark:bg-[#16100E] border border-[#EBE1D3] dark:border-[#2D211A] hover:border-[#8B1E13] dark:hover:border-[#D99B26] hover:bg-white dark:hover:bg-[#231A16] transition-all text-center group"
                 >
                   <div className="text-xl mb-1 group-hover:scale-110 transition-transform">
                     {t.titleBg.includes('Кукери') ? '👹' : t.titleBg.includes('Бабинден') ? '👵' : t.titleBg.includes('Трифон') ? '🍇' : t.titleBg.includes('бабуната') ? '🔥' : t.titleBg.includes('Лазаруване') ? '🌸' : '🥚'}
                   </div>
-                  <h4 className="font-serif text-xs font-bold text-[#2D241E] group-hover:text-[#8B1E13] transition-colors line-clamp-1">
+                  <h4 className="font-serif text-xs font-bold text-[#2D241E] dark:text-[#EAE2D8] group-hover:text-[#8B1E13] dark:group-hover:text-[#D99B26] transition-colors line-clamp-1">
                     {lang === 'bg' ? t.titleBg.replace(/^\d+\.\s*/, '') : t.titleEn.replace(/^\d+\.\s*/, '')}
                   </h4>
-                  <span className="text-[10px] text-[#8A796D] block mt-0.5">
+                  <span className="text-[10px] text-[#8A796D] dark:text-[#A8988B] block mt-0.5">
                     {lang === 'bg' ? t.dateBg : t.dateEn}
                   </span>
                 </Link>
@@ -267,7 +267,7 @@ export default function HomePage() {
           </div>
 
           {/* Bottom block: 5 Ensembles preview + Join CTA */}
-          <div className="bg-gradient-to-r from-[#2A1F1B] to-[#1C1613] text-white rounded-2xl p-6 sm:p-10 shadow-lg relative overflow-hidden">
+          <div className="bg-gradient-to-r from-[#2A1F1B] to-[#1C1613] text-white rounded-2xl p-6 sm:p-10 shadow-lg relative overflow-hidden border border-[#3D2D24]">
             <div className="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
               <div className="max-w-2xl space-y-3">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#8B1E13] text-[#FDE3A7] text-xs font-bold">

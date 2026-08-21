@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @layer base {
   :root {
     --font-serif: 'Georgia', Cambria, 'Times New Roman', serif;
@@ -11,6 +13,13 @@
     font-family: var(--font-sans);
     background-color: #FAF8F5;
     color: #2D241E;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  html.dark {
+    background-color: #15100E;
+    color: #EAE2D8;
+    color-scheme: dark;
   }
 }
 
@@ -34,6 +43,24 @@
   height: 6px;
 }
 
+.dark .shevitsa-border {
+  background-image: repeating-linear-gradient(
+    45deg,
+    #B33927 0,
+    #B33927 6px,
+    #2D231E 6px,
+    #2D231E 10px,
+    #2A6B4D 10px,
+    #2A6B4D 16px,
+    #2D231E 16px,
+    #2D231E 20px,
+    #D99B26 20px,
+    #D99B26 24px,
+    #2D231E 24px,
+    #2D231E 28px
+  );
+}
+
 .shevitsa-subtle {
   background-image: repeating-linear-gradient(
     90deg,
@@ -49,6 +76,20 @@
   height: 4px;
 }
 
+.dark .shevitsa-subtle {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #B33927 0,
+    #B33927 8px,
+    #261D18 8px,
+    #261D18 12px,
+    #D99B26 12px,
+    #D99B26 16px,
+    #261D18 16px,
+    #261D18 20px
+  );
+}
+
 /* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
@@ -57,9 +98,15 @@
 ::-webkit-scrollbar-track {
   background: #F2ECE1;
 }
+.dark ::-webkit-scrollbar-track {
+  background: #1F1714;
+}
 ::-webkit-scrollbar-thumb {
   background: #D1C2AD;
   border-radius: 4px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #423229;
 }
 ::-webkit-scrollbar-thumb:hover {
   background: #B33927;
