@@ -23,12 +23,16 @@ export const SECTION_TYPES: Record<string, { name: string; icon: string; desc: s
     { key: 'aside_items', label: 'Каре отстрани: списък', type: 'strings', addLabel: 'Добави точка' },
     { key: 'aside_contacts', label: 'Покажи телефона и имейла в карето', type: 'bool' },
     { key: 'aside_note', label: 'Каре отстрани: бележка', type: 'textarea' },
+    { key: 'facts', label: 'Каре отстрани: кратка информация', type: 'list', itemLabel: 'Ред', summary: (o: any) => [o.label, o.value].filter(Boolean).join(': '), fields: [
+      { key: 'label', label: 'Какво', type: 'text', placeholder: 'Репетиции' },
+      { key: 'value', label: 'Стойност', type: 'text', placeholder: 'Вторник и четвъртък, 18:00' },
+    ] },
   ] },
   cards: { name: 'Карти', icon: '🗂', desc: 'Няколко карти с заглавие и кратък текст', fields: [
     label, heading, { key: 'intro', label: 'Въвеждащ текст', type: 'rich', small: true },
     { key: 'style', label: 'Вид на картите', type: 'select', options: [
       { value: 'plain', label: 'Обикновени' }, { value: 'numbered', label: 'С номера 01, 02, 03…' },
-      { value: 'links', label: 'Връзки със стрелка' }, { value: 'letters', label: 'Големи букви' }, { value: 'timeline', label: 'Етапи' }] },
+      { value: 'links', label: 'Връзки със стрелка' }, { value: 'groups', label: 'Колективи (кръгче с буква)' }, { value: 'calendar', label: 'Календар на зелена лента' }, { value: 'steps', label: 'Големи карти (Включи се)' }] },
     { key: 'columns', label: 'Карти на ред', type: 'select', options: [{ value: 3, label: '3' }, { value: 2, label: '2' }, { value: 4, label: '4' }, { value: 6, label: '6' }] },
     { key: 'items', label: 'Карти', type: 'list', itemLabel: 'Карта', fields: [
       { key: 'meta', label: 'Малък надпис (по желание)', type: 'text' },
@@ -79,8 +83,13 @@ export const SECTION_TYPES: Record<string, { name: string; icon: string; desc: s
     { key: 'filters', label: 'Покажи бутони за категориите', type: 'bool' },
     { key: 'empty', label: 'Текст, когато още няма новини (празно = секцията се скрива)', type: 'text' },
   ] },
-  events: { name: 'Събития', icon: 'calendar', desc: 'Показва събитията', fields: [label, heading] },
-  contact: { name: 'Контакти и форма', icon: '✉️', desc: 'Адрес, телефони, работно време, форма и карта (данните са в „Контакти и меню“)', fields: [label] },
+  events: { name: 'Събития', icon: 'calendar', desc: 'Показва предстоящите събития (отминалите се скриват сами)', fields: [
+    label, heading, { key: 'count', label: 'Колко да се показват (празно = всички)', type: 'number' },
+    { key: 'empty', label: 'Текст, когато няма предстоящи събития', type: 'text' },
+  ] },
+  contact: { name: 'Контакти и форма', icon: '✉️', desc: 'Адрес, телефони, работно време, форма и карта (данните са в „Контакти и меню“)', fields: [
+    label, heading, { key: 'form', label: 'Покажи формата за съобщение (без нея – адрес и карта един до друг)', type: 'bool' },
+  ] },
 };
 
 export const HERO_FIELDS: Field[] = [
@@ -94,6 +103,7 @@ export const HERO_FIELDS: Field[] = [
 
 export const PAGES: { file: string; name: string; url: string }[] = [
   { file: 'home', name: 'Начало', url: '/' },
+  { file: 'vklyuchi-se', name: 'Включи се', url: '/vklyuchi-se/' },
   { file: 'tradicii', name: 'Традиции', url: '/tradicii/' },
   { file: 'avtentichno-lazaruvane', name: 'Автентично Лазаруване', url: '/автентично-лазаруване/' },
   { file: 'za-nas', name: 'За нас', url: '/za-nas/' },

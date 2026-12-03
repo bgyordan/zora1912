@@ -13,8 +13,11 @@ const docs = (await getCollection('documents')).sort((a, b) => a.data.order - b.
 const events = (await getCollection('events')).sort((a, b) => +a.data.start - +b.data.start);
 const pad = (i: number) => String(i + 1).padStart(2, '0');
 const cats = [...new Set(posts.flatMap((p) => p.data.categories))];
-const isYear = (s: any) => s.type === 'text' && s.aside_big && !s.aside_title && !s.aside_items && !s.aside_note && !s.aside_contacts;
-const hidden = (s: any) => (s.type === 'posts' && !posts.length && !s.empty) || (s.type === 'events' && !events.length && !s.empty);
+const isYear = (s: any) => s.type === 'text' && s.aside_big && !s.aside_title && !s.aside_items && !s.aside_note && !s.aside_contacts && !s.facts;
+const hasAside = (s: any) => s.aside_title || s.aside_items || s.aside_big || s.aside_note || s.facts;
+const today = new Date().toISOString().slice(0, 10);
+const iso = (d?: Date) => (d ? d.toISOString().slice(0, 10) : '');
+const hidden = (s: any) => s.type === 'posts' && !posts.length && !s.empty;
 const noHead = (s: any) => ['cta', 'mission', 'quote'].includes(s.type) || isYear(s) || (s.type === 'posts' && !posts.length && !s.empty);
 const lines = (t?: string) => (t || '').split('\n');
 ---
@@ -43,10 +46,11 @@ const lines = (t?: string) => (t || '').split('\n');
       )}
 
       {s.type === 'text' && !isYear(s) && (
-        <div class={s.aside_title || s.aside_items || s.aside_big ? 'split' : 'prose'}>
+        <div class={hasAside(s) ? 'split' : 'prose narrowish'}>
           <div class="prose" set:html={md(s.body)} />
-          {(s.aside_title || s.aside_items || s.aside_big) && (
+          {hasAside(s) && (
             <aside class="aside">
+              {s.facts && <dl class="facts">{s.facts.map((f: any) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}</dl>}
               {s.aside_big && <div class="big">{s.aside_big}</div>}
               {s.aside_title && (s.aside_big ? <p set:html={mdInline(s.aside_title)} /> : <h3>{s.aside_title}</h3>)}
               {s.aside_items && <ul class="checks">{s.aside_items.map((i: string) => <li>{i}</li>)}</ul>}
@@ -65,6 +69,7 @@ const lines = (t?: string) => (t || '').split('\n');
               const inner = (
                 <>
                   {s.style === 'numbered' && <span class="num">{pad(i)}</span>}
+                  {s.style === 'groups' && <span class="gicon" aria-hidden="true">{(it.title || '?').trim().charAt(0)}</span>}
                   {it.meta && <span class="meta">{it.meta}</span>}
                   {it.title && <h3>{it.title}</h3>}
                   {it.text && <p set:html={mdInline(it.text)} />}
@@ -185,15 +190,28 @@ const lines = (t?: string) => (t || '').split('\n');
         </div>
       )}
 
-      {s.type === 'events' && !events.length && <p class="empty">{s.empty}</p>}
-      {s.type === 'events' && events.length > 0 && (
-        <div class="events">
-          {events.map((e) => (
-            <a class="event" href={`/event/${e.id}/`}>
-              <span class="edate"><b>{e.data.start.getUTCDate()}</b>{fmtDate(e.data.start).split(' ').slice(1).join(' ')}</span>
-              <span><h3>{e.data.title}</h3>{e.data.location && <p>{e.data.location}</p>}</span>
-            </a>
-          ))}
+      {s.type === 'events' && (
+        <div class="events-wrap" data-events data-count={s.count || 0}>
+          <div class="events">
+            {events.map((e) => (
+              <a class="event" href={`/event/${e.id}/`} data-end={iso(e.data.end || e.data.start)} hidden={iso(e.data.end || e.data.start) < today}>
+                <span class="edate"><b>{e.data.start.getUTCDate()}</b>{fmtDate(e.data.start).split(' ')[1]}</span>
+                <span class="ebody"><h3>{e.data.title}</h3><p>{[e.data.time, e.data.location].filter(Boolean).join(' · ')}</p></span>
+                <span class="earrow" aria-hidden="true">→</span>
+              </a>
+            ))}
+          </div>
+          <p class="empty" hidden={events.some((e) => iso(e.data.end || e.data.start) >= today)}>{s.empty || 'В момента няма обявени събития.'}</p>
+          {s.count ? <p class="more-line"><a class="sec-more" href="/events/">Всички събития →</a></p> : (
+            <details class="past" hidden={!events.some((e) => iso(e.data.end || e.data.start) < today)}>
+              <summary>Отминали събития</summary>
+              <div class="events past-list">
+                {[...events].reverse().filter((e) => iso(e.data.end || e.data.start) < today).map((e) => (
+                  <a class="event" href={`/event/${e.id}/`}><span class="edate"><b>{e.data.start.getUTCDate()}</b>{fmtDate(e.data.start).split(' ').slice(1).join(' ')}</span><span class="ebody"><h3>{e.data.title}</h3></span></a>
+                ))}
+              </div>
+            </details>
+          )}
         </div>
       )}
 
@@ -214,7 +232,7 @@ const lines = (t?: string) => (t || '').split('\n');
 
       {s.type === 'contact' && (
         <>
-          <div class="contact-grid">
+          <div class={s.form === false ? 'contact-grid visit' : 'contact-grid'}>
             <div class="contact-info">
               <h3>Адрес</h3>
               <p class="big-text">{settings.address}</p>
@@ -223,13 +241,16 @@ const lines = (t?: string) => (t || '').split('\n');
               <h3>Имейл</h3>
               <p class="big-text"><a href={`mailto:${settings.email}`}>{settings.email}</a></p>
               {settings.hours && <><h3>Работно време</h3><dl class="hours">{settings.hours.map((h) => <><dt>{h.day}</dt><dd>{h.time}</dd></>)}</dl></>}
-              {settings.people && <><h3>Ръководство</h3><dl class="hours">{settings.people.map((h) => <><dt>{h.role}</dt><dd>{h.name}</dd></>)}</dl></>}
-              {settings.eik && <p class="small">Булстат {settings.eik}</p>}
+              {s.form !== false && settings.people && <><h3>Ръководство</h3><dl class="hours">{settings.people.map((h) => <><dt>{h.role}</dt><dd>{h.name}</dd></>)}</dl></>}
+              {s.form !== false && settings.eik && <p class="small">Булстат {settings.eik}</p>}
+              {s.form === false && <p><a class="btn small" href="/kontakti/">Всички контакти и форма →</a></p>}
               {settings.facebook && <p><a href={settings.facebook} target="_blank" rel="noopener">Facebook</a></p>}
             </div>
-            <div class="contact-form"><h3>Пишете ни</h3><p class="small">Ако имате въпроси или искате да се свържете с нас, изпратете съобщение.</p><ContactForm /></div>
+            {s.form === false
+              ? (settings.map && <div class="map"><iframe src={settings.map} title="Карта – как да ни намерите" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>)
+              : <div class="contact-form"><h3>Пишете ни</h3><p class="small">Ако имате въпроси или искате да се свържете с нас, изпратете съобщение.</p><ContactForm /></div>}
           </div>
-          {s.map !== false && settings.map && (
+          {s.form !== false && s.map !== false && settings.map && (
             <div class="map"><iframe src={settings.map} title="Карта – как да ни намерите" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
           )}
         </>
@@ -237,3 +258,17 @@ const lines = (t?: string) => (t || '').split('\n');
     </div>
   </section>
 ))}
+
+<script>
+  // Отминалите събития се скриват и в браузъра, за да не стоят до следващото публикуване.
+  const t = new Date(); const today = new Date(t.getTime() - t.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  document.querySelectorAll<HTMLElement>('[data-events]').forEach((w) => {
+    const max = Number(w.dataset.count || 0); let shown = 0;
+    w.querySelectorAll<HTMLElement>('.events:not(.past-list) .event').forEach((e) => {
+      const up = (e.dataset.end || '') >= today && (!max || shown < max);
+      if (up) shown++;
+      e.hidden = !up;
+    });
+    const empty = w.querySelector<HTMLElement>('.empty'); if (empty) empty.hidden = shown > 0;
+  });
+</script>

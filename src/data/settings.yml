@@ -18,14 +18,7 @@ people:
   - { role: Секретар, name: Тодорка Костова Монева }
 map: https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2903.0483870632297!2d27.60155697669528!3d43.29177117688321!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40a4fafba7db42ef%3A0xe5479fa679ec3fc8!2z0J3QsNGA0L7QtNC90L4g0YfQuNGC0LDQu9C40YnQtSAi0JfQvtGA0LAgMTkxMiI!5e0!3m2!1sbg!2sbg!4v1700000000000!5m2!1sbg!2sbg
 menu:
-  - { text: Начало, link: / }
-  - { text: Традиции, link: /tradicii/ }
-  - text: За нас
-    link: /za-nas/
-    children:
-      - { text: История, link: /istoria/ }
-      - { text: Екип, link: /ekip/ }
-      - { text: Документи, link: /dokumenti/ }
+  - { text: Събития, link: /events/ }
   - text: Дейности
     link: /dejnosti/
     children:
@@ -34,9 +27,22 @@ menu:
       - { text: Театър, link: /teatar/ }
       - { text: Библиотека, link: /biblioteka/ }
       - { text: Музейна сбирка, link: /muzeina/ }
+  - text: Традиции
+    link: /tradicii/
+    children:
+      - { text: Календар на обичаите, link: /tradicii/ }
+      - { text: Автентично Лазаруване, link: /автентично-лазаруване/ }
   - { text: Новини, link: /novini/ }
   - { text: Галерия, link: /galeria/ }
+  - text: За нас
+    link: /za-nas/
+    children:
+      - { text: За читалището, link: /za-nas/ }
+      - { text: История, link: /istoria/ }
+      - { text: Екип, link: /ekip/ }
+      - { text: Документи, link: /dokumenti/ }
   - { text: Контакти, link: /kontakti/ }
+join_button: { text: Включи се, link: /vklyuchi-se/ }
 categories:
   - { name: Новини, slug: novini-k }
   - { name: Събития, slug: sabitiya }

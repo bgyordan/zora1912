@@ -381,6 +381,18 @@ collections:
           label: 'Странично каре: бележка'
           widget: text
           required: false
+        - name: facts
+          label: 'Странично каре: кратка информация'
+          widget: list
+          required: false
+          summary: '{{fields.label}}: {{fields.value}}'
+          fields:
+          - name: label
+            label: Какво
+            widget: string
+          - name: value
+            label: Стойност
+            widget: string
       - name: cards
         label: Карти
         widget: object
@@ -411,8 +423,12 @@ collections:
             value: numbered
           - label: Връзки със стрелка
             value: links
-          - label: Големи букви
-            value: letters
+          - label: Колективи (кръгче с буква)
+            value: groups
+          - label: Календар на зелена лента
+            value: calendar
+          - label: Големи карти
+            value: steps
         - name: columns
           label: Колони
           widget: select
@@ -616,18 +632,35 @@ collections:
           widget: boolean
           required: false
       - name: events
-        label: Събития (от раздел „Събития“)
+        label: Предстоящи събития
         widget: object
         fields:
         - *id001
         - *id002
+        - name: count
+          label: Колко (празно = всички)
+          widget: number
+          required: false
+        - name: empty
+          label: Текст, когато няма събития
+          widget: string
+          required: false
       - name: contact
         label: Контакти + форма
         widget: object
         fields:
         - *id001
+        - *id002
+        - name: form
+          label: Покажи формата (без нея – адрес и карта)
+          widget: boolean
+          required: false
       typeKey: type
       summary: '{{fields.label}} {{fields.heading}}'
+  - name: vklyuchi-se
+    label: Включи се
+    file: src/content/pages/vklyuchi-se.yml
+    fields: *id006
   - name: tradicii
     label: Традиции
     file: src/content/pages/tradicii.yml
@@ -789,6 +822,17 @@ collections:
       label: Карта (адрес за вграждане от Google Maps)
       widget: string
       required: false
+    - name: join_button
+      label: Бутон „Включи се“ в менюто
+      widget: object
+      required: false
+      fields:
+      - name: text
+        label: Текст
+        widget: string
+      - name: link
+        label: Връзка
+        widget: string
     - name: categories
       label: Категории на новините
       widget: list

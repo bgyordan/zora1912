@@ -1,20 +1,16 @@
 ---
-import '@fontsource/cormorant-garamond/cyrillic-300.css';
-import '@fontsource/cormorant-garamond/latin-300.css';
-import '@fontsource/cormorant-garamond/cyrillic-400.css';
-import '@fontsource/cormorant-garamond/latin-400.css';
-import '@fontsource/cormorant-garamond/cyrillic-400-italic.css';
-import '@fontsource/cormorant-garamond/latin-400-italic.css';
-import '@fontsource/cormorant-garamond/cyrillic-600.css';
-import '@fontsource/cormorant-garamond/latin-600.css';
-import '@fontsource/lora/cyrillic-400.css';
-import '@fontsource/lora/latin-400.css';
-import '@fontsource/lora/cyrillic-400-italic.css';
-import '@fontsource/lora/latin-400-italic.css';
-import '@fontsource/lora/cyrillic-600.css';
-import '@fontsource/lora/latin-600.css';
-import '@fontsource/forum/cyrillic-400.css';
-import '@fontsource/forum/latin-400.css';
+import '@fontsource/sofia-sans/cyrillic-400.css';
+import '@fontsource/sofia-sans/latin-400.css';
+import '@fontsource/sofia-sans/cyrillic-400-italic.css';
+import '@fontsource/sofia-sans/latin-400-italic.css';
+import '@fontsource/sofia-sans/cyrillic-600.css';
+import '@fontsource/sofia-sans/latin-600.css';
+import '@fontsource/sofia-sans/cyrillic-700.css';
+import '@fontsource/sofia-sans/latin-700.css';
+import '@fontsource/sofia-sans-condensed/cyrillic-700.css';
+import '@fontsource/sofia-sans-condensed/latin-700.css';
+import '@fontsource/sofia-sans-condensed/cyrillic-800.css';
+import '@fontsource/sofia-sans-condensed/latin-800.css';
 import '../styles/site.css';
 import { settings, tel } from '../lib/util';
 interface Props { title: string; description?: string; image?: string; }
@@ -23,7 +19,7 @@ const path = decodeURI(Astro.url.pathname);
 const fullTitle = title === 'Начало' ? `${settings.site_name} – ${settings.tagline}` : `${title} – ${settings.site_name}`;
 const isActive = (link: string) => (link === '/' ? path === '/' : path.startsWith(link));
 const year = new Date().getFullYear();
-const flatMenu = settings.menu.flatMap((m) => [m, ...(m.children || [])]);
+const flatMenu = settings.menu.flatMap((m) => [m, ...(m.children || [])]).filter((m, i, all) => all.findIndex((x) => x.link === m.link) === i);
 ---
 <!doctype html>
 <html lang="bg">
@@ -46,6 +42,14 @@ const flatMenu = settings.menu.flatMap((m) => [m, ...(m.children || [])]);
 </head>
 <body>
   <a class="skip" href="#main">Към съдържанието</a>
+  <script is:inline>try { if (localStorage.getItem('zora_big') === '1') document.documentElement.classList.add('big'); } catch (e) {}</script>
+  <div class="topbar">
+    <div class="wrap topbar-in">
+      <p><span class="tb-item">{settings.address}</span><a class="tb-item" href={tel(settings.phone)}>☎ {settings.phone}</a>{settings.hours?.[0] && <span class="tb-item tb-hours">{settings.hours[0].day}: {settings.hours[0].time}</span>}</p>
+      <button type="button" class="textsize" id="textsize" aria-pressed="false" title="По-едър текст"><span aria-hidden="true">А<sup>+</sup></span> По-едър текст</button>
+    </div>
+  </div>
+  <div class="shevica" aria-hidden="true"></div>
   <header class="header">
     <div class="wrap header-in">
       <a href="/" class="brand">
@@ -65,6 +69,7 @@ const flatMenu = settings.menu.flatMap((m) => [m, ...(m.children || [])]);
             </li>
           ))}
         </ul>
+        {settings.join_button && <a class="join" href={settings.join_button.link}>{settings.join_button.text}</a>}
         <div class="nav-extra">
           <p class="nav-extra-t">Свържете се с нас</p>
           <a class="nav-call" href={tel(settings.phone)}><span>Телефон</span><b>{settings.phone}</b></a>
@@ -75,6 +80,7 @@ const flatMenu = settings.menu.flatMap((m) => [m, ...(m.children || [])]);
   </header>
   <main id="main"><slot /></main>
   <footer class="footer">
+    <div class="shevica" aria-hidden="true"></div>
     <div class="wrap footer-grid">
       <div class="footer-about">
         <a href="/" class="footer-brand"><img src={settings.logo} alt="" width="64" height="64" class="footer-logo" /><span><b>Зора-1912</b><small>Народно читалище</small></span></a>
@@ -121,6 +127,18 @@ const flatMenu = settings.menu.flatMap((m) => [m, ...(m.children || [])]);
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && t.checked) { t.checked = false; t.dispatchEvent(new Event('change')); } });
       nav.addEventListener('click', function (e) { if (e.target.closest('a') && t.checked) { t.checked = false; } });
       window.addEventListener('pageshow', function () { if (t.checked) { t.checked = false; } });
+    })();
+  </script>
+  <script is:inline>
+    (function () {
+      var b = document.getElementById('textsize'), h = document.documentElement;
+      if (!b) return;
+      b.setAttribute('aria-pressed', h.classList.contains('big') ? 'true' : 'false');
+      b.addEventListener('click', function () {
+        var on = h.classList.toggle('big');
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        try { localStorage.setItem('zora_big', on ? '1' : '0'); } catch (e) {}
+      });
     })();
   </script>
   <script is:inline>

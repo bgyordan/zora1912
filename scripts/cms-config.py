@@ -21,11 +21,12 @@ types = [
   {'name': 'text', 'label': 'Текст', 'widget': 'object', 'fields': [lbl, head, opt(mdw('body', 'Текст')),
     opt(s('aside_big', 'Странично каре: голямо число')), opt(s('aside_title', 'Странично каре: заглавие')),
     {'name': 'aside_items', 'label': 'Странично каре: списък', 'widget': 'list', 'required': False},
-    b('aside_contacts', 'Странично каре: покажи телефон и имейл'), opt(t('aside_note', 'Странично каре: бележка'))]},
+    b('aside_contacts', 'Странично каре: покажи телефон и имейл'), opt(t('aside_note', 'Странично каре: бележка')),
+    {'name': 'facts', 'label': 'Странично каре: кратка информация', 'widget': 'list', 'required': False, 'summary': '{{fields.label}}: {{fields.value}}', 'fields': [s('label', 'Какво'), s('value', 'Стойност')]}]},
   {'name': 'cards', 'label': 'Карти', 'widget': 'object', 'fields': [lbl, head, opt(mdw('intro', 'Въвеждащ текст')),
     {'name': 'style', 'label': 'Вид', 'widget': 'select', 'required': False, 'options': [
       {'label': 'Обикновени', 'value': 'plain'}, {'label': 'Номерирани (01, 02…)', 'value': 'numbered'},
-      {'label': 'Връзки със стрелка', 'value': 'links'}, {'label': 'Големи букви', 'value': 'letters'}]},
+      {'label': 'Връзки със стрелка', 'value': 'links'}, {'label': 'Колективи (кръгче с буква)', 'value': 'groups'}, {'label': 'Календар на зелена лента', 'value': 'calendar'}, {'label': 'Големи карти', 'value': 'steps'}]},
     {'name': 'columns', 'label': 'Колони', 'widget': 'select', 'options': [2, 3, 4, 6], 'default': 3, 'required': False},
     {'name': 'items', 'label': 'Карти', 'widget': 'list', 'fields': item, 'summary': '{{fields.title}}'},
     opt(s('note', 'Бележка под картите'))]},
@@ -51,8 +52,8 @@ types = [
   {'name': 'documents', 'label': 'Документи (от раздел „Документи“)', 'widget': 'object', 'fields': [lbl, head]},
   {'name': 'posts', 'label': 'Последни публикации', 'widget': 'object', 'fields': [lbl, head,
     {'name': 'count', 'label': 'Брой', 'widget': 'number', 'default': 3, 'value_type': 'int'}, b('filters', 'Покажи филтър по категории')]},
-  {'name': 'events', 'label': 'Събития (от раздел „Събития“)', 'widget': 'object', 'fields': [lbl, head]},
-  {'name': 'contact', 'label': 'Контакти + форма', 'widget': 'object', 'fields': [lbl]},
+  {'name': 'events', 'label': 'Предстоящи събития', 'widget': 'object', 'fields': [lbl, head, {'name': 'count', 'label': 'Колко (празно = всички)', 'widget': 'number', 'required': False}, opt(s('empty', 'Текст, когато няма събития'))]},
+  {'name': 'contact', 'label': 'Контакти + форма', 'widget': 'object', 'fields': [lbl, head, b('form', 'Покажи формата (без нея – адрес и карта)')]},
 ]
 page_fields = [
   {'name': 'slug', 'label': 'Адрес', 'widget': 'hidden'},
@@ -69,7 +70,7 @@ page_fields = [
   opt(mdw('body', 'Основен текст (за прости страници)')),
   {'name': 'sections', 'label': 'Секции на страницата', 'widget': 'list', 'required': False, 'types': types, 'typeKey': 'type', 'summary': '{{fields.label}} {{fields.heading}}'},
 ]
-PAGES = [('home', 'Начало'), ('tradicii', 'Традиции'), ('avtentichno-lazaruvane', 'Автентично Лазаруване'), ('za-nas', 'За нас'), ('istoria', 'История'),
+PAGES = [('home', 'Начало'), ('vklyuchi-se', 'Включи се'), ('tradicii', 'Традиции'), ('avtentichno-lazaruvane', 'Автентично Лазаруване'), ('za-nas', 'За нас'), ('istoria', 'История'),
          ('ekip', 'Екип'), ('dokumenti', 'Документи'), ('dejnosti', 'Дейности'), ('tanzov-sastav', 'Танцов състав'), ('hor', 'Хор'), ('teatar', 'Театър'),
          ('biblioteka', 'Библиотека'), ('muzeina', 'Музейна сбирка'), ('novini', 'Новини'), ('galeria', 'Галерия'), ('kontakti', 'Контакти'), ('poveritelnost', 'Поверителност')]
 
@@ -117,6 +118,7 @@ config = {
          {'name': 'hours', 'label': 'Работно време', 'widget': 'list', 'required': False, 'summary': '{{fields.day}}: {{fields.time}}', 'fields': [s('day', 'Дни'), s('time', 'Часове')]},
          {'name': 'people', 'label': 'Ръководство (на „Контакти“)', 'widget': 'list', 'required': False, 'summary': '{{fields.role}}: {{fields.name}}', 'fields': [s('role', 'Длъжност'), s('name', 'Име')]},
          opt(s('map', 'Карта (адрес за вграждане от Google Maps)')),
+         {'name': 'join_button', 'label': 'Бутон „Включи се“ в менюто', 'widget': 'object', 'required': False, 'fields': [s('text', 'Текст'), s('link', 'Връзка')]},
          {'name': 'categories', 'label': 'Категории на новините', 'widget': 'list', 'summary': '{{fields.name}}',
           'hint': 'Ако добавите категория, добавете я и в настройката на „Новини и статии“ (помолете администратора).',
           'fields': [s('name', 'Име'), s('slug', 'Адрес (латиница, напр. novini)')]}]}]},

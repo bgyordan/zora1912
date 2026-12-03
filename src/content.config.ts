@@ -34,6 +34,8 @@ const section = z.object({
   cite: z.string().optional(),
   empty: z.string().optional(),
   map: z.boolean().optional(),
+  form: z.boolean().optional(),
+  facts: z.array(z.object({ label: z.string(), value: z.coerce.string() })).optional(),
   images: z.array(z.object({ src: z.string(), caption: z.string().optional() })).optional(),
 }).passthrough();
 

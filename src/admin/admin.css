@@ -1,9 +1,9 @@
-/* Admin panel — НЧ „Зора-1912“ (тъмнозелено и златно, като сайта) */
+/* Admin panel — НЧ „Зора-1912“ (като сайта: лен, червено, зелено) */
 :root {
-  --navy: #1e4d1e; --navy-d: #10290f; --ink: #1a1208; --muted: #6b5d4a; --faint: #9a8c78;
-  --teal: #8a6a12; --teal-d: #6f550e; --teal-soft: #f6efdc;
-  --bg: #faf7f0; --line: #e8dfcc; --red: #9b2c22; --ok: #2f6b2f; --warn: #8a6516;
-  --r: 14px; --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; --serif: 'Cormorant Garamond', Georgia, serif;
+  --navy: #24452c; --navy-d: #17301d; --ink: #221d17; --muted: #6b6155; --faint: #9a8f80;
+  --teal: #a62a22; --teal-d: #861f19; --teal-soft: #f8ebe7;
+  --bg: #f8f3ea; --line: #e7dccb; --red: #a62a22; --ok: #2f6b2f; --warn: #8a6516;
+  --r: 14px; --sans: 'Sofia Sans', system-ui, sans-serif; --serif: 'Sofia Sans Condensed', 'Sofia Sans', sans-serif;
 }
 *, *::before, *::after { box-sizing: border-box; }
 html, body { margin: 0; }
