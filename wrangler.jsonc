@@ -18,8 +18,10 @@
   "vars": {
     "CONTACT_TO": "zora_chernevo@abv.bg",
     "CONTACT_FROM": "forma@zora-1912.com",
-    "REPO": "bgyordan/zora1912"
+    "REPO": "bgyordan/zora1912",
+    // GitHub OAuth app „Зора-1912 админ панел“ (bgyordan) – първият вход в /admin/. Client ID не е тайна.
+    "GITHUB_CLIENT_ID": "Ov23liHBYsPSRfST7KfB"
   }
   // Secrets (set in the Cloudflare dashboard, never committed):
-  //   GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET  – GitHub OAuth app for /admin/pro
+  //   GITHUB_CLIENT_SECRET  – секретът на GitHub OAuth приложението (Settings → Variables and Secrets)
 }
