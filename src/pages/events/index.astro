@@ -1,0 +1,8 @@
+---
+import Base from '../../layouts/Base.astro';
+import Sections from '../../components/Sections.astro';
+---
+<Base title="Събития" description="Събития в Народно читалище „Зора-1912“, с. Чернево.">
+  <section class="hero"><div class="wrap"><div class="label">Събития</div><h1>Календар на <em>събитията</em></h1></div></section>
+  <Sections sections={[{ type: 'events', empty: 'В момента няма обявени събития.' }]} />
+</Base>

@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "zora1912-site",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*", "/admin/pro/config.yml"]
+  },
+  // Формата за контакт праща писма през Cloudflare Email Routing. Разкоментирайте реда,
+  // след като Email Routing е включен за zora-1912.com и zora_chernevo@abv.bg е потвърден (виж README).
+  // "send_email": [{ "name": "MAIL", "destination_address": "zora_chernevo@abv.bg" }],
+  // Admin panel editors and sessions. Wrangler creates the namespace on the first deploy.
+  "kv_namespaces": [{ "binding": "USERS" }],
+  "vars": {
+    "CONTACT_TO": "zora_chernevo@abv.bg",
+    "CONTACT_FROM": "forma@zora-1912.com",
+    "REPO": "bgyordan/zora1912"
+  }
+  // Secrets (set in the Cloudflare dashboard, never committed):
+  //   GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET  – GitHub OAuth app for /admin/pro
+}

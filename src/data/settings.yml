@@ -1,0 +1,43 @@
+site_name: НЧ „Зора-1912“
+tagline: Народно читалище в с. Чернево, общ. Суворово
+logo: /logo.png
+phone: 05153 7511
+phone2: 0893 368 321
+email: zora_chernevo@abv.bg
+facebook: ""
+legal_name: Народно читалище „Зора-1912“
+eik: "000085189"
+address: ул. „Победа“ 1, п.к. 9174, с. Чернево, общ. Суворово
+footer_text: © {year} Народно читалище „Зора-1912“
+about: Повече от 110 години читалището е сърцето на културния живот в Чернево – място, където се ражда театърът, пее хорът, танцува ансамбълът и живее паметта на поколенията.
+hours:
+  - { day: Понеделник – Петък, time: 09:00 – 17:00 }
+  - { day: Събота и неделя, time: Почивни дни }
+people:
+  - { role: Председател, name: Галина Янчева Димитрова }
+  - { role: Секретар, name: Тодорка Костова Монева }
+map: https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2903.0483870632297!2d27.60155697669528!3d43.29177117688321!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40a4fafba7db42ef%3A0xe5479fa679ec3fc8!2z0J3QsNGA0L7QtNC90L4g0YfQuNGC0LDQu9C40YnQtSAi0JfQvtGA0LAgMTkxMiI!5e0!3m2!1sbg!2sbg!4v1700000000000!5m2!1sbg!2sbg
+menu:
+  - { text: Начало, link: / }
+  - { text: Традиции, link: /tradicii/ }
+  - text: За нас
+    link: /za-nas/
+    children:
+      - { text: История, link: /istoria/ }
+      - { text: Екип, link: /ekip/ }
+      - { text: Документи, link: /dokumenti/ }
+  - text: Дейности
+    link: /dejnosti/
+    children:
+      - { text: Танцов състав, link: /танцов-състав/ }
+      - { text: Хор, link: /hor/ }
+      - { text: Театър, link: /teatar/ }
+      - { text: Библиотека, link: /biblioteka/ }
+      - { text: Музейна сбирка, link: /muzeina/ }
+  - { text: Новини, link: /novini/ }
+  - { text: Галерия, link: /galeria/ }
+  - { text: Контакти, link: /kontakti/ }
+categories:
+  - { name: Новини, slug: novini-k }
+  - { name: Събития, slug: sabitiya }
+  - { name: Обяви, slug: obyavi }
