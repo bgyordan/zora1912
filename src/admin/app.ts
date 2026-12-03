@@ -618,7 +618,7 @@ async function usersView() {
     });
   } },
     h('div', { class: 'field' }, h('label', { class: 'flabel' }, 'Име'), name),
-    h('div', { class: 'field' }, h('label', { class: 'flabel' }, 'Потребителско име'), h('div', { class: 'hint' }, 'С него служителят влиза. Латиница или кирилица, без интервали – напр. galina. Може и имейл.'), email),
+    h('div', { class: 'field' }, h('label', { class: 'flabel' }, 'Потребителско име'), h('div', { class: 'hint' }, 'С него служителят влиза. Букви (латиница или кирилица), цифри, точка, тире или долна черта – напр. galina. Може и имейл.'), email),
     h('div', { class: 'field' }, h('label', { class: 'flabel' }, 'Начална парола'), h('div', { class: 'row' }, pass,
       h('button', { type: 'button', class: 'btn ghost small', onclick: () => { pass.value = genPassword(); } }, 'Нова'))),
     h('label', { class: 'check' }, admin, h('span', null, 'Може да добавя и други служители')),
