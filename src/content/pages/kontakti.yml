@@ -1,0 +1,9 @@
+title: Контакти
+slug: kontakti
+description: Адрес, телефони, имейл и работно време на Народно читалище „Зора-1912“, с. Чернево.
+hero:
+  label: НЧ „Зора-1912“ • С. Чернево
+  title: Свържете се *с нас*
+sections:
+  - type: contact
+    map: true

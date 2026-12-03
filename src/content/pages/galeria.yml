@@ -1,0 +1,11 @@
+title: Галерия
+slug: galeria
+description: Снимки от живота на Народно читалище „Зора-1912“ – самодейност, обичаи, празници.
+hero:
+  label: Галерия
+  title: Снимки от *живота на читалището*
+sections:
+  - type: gallery
+    images:
+      - src: "/uploads/2026/05/zora_front_1.jpg"
+        caption: "Сградата на читалището"

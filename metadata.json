@@ -1,6 +1,0 @@
-{
-  "name": "НЧ Зора-1912 Чернево",
-  "description": "Официален дигитален портал на Народно читалище „Зора-1912“ с. Чернево – история, фолклорни състави, традиции, библиотека и етнографска сбирка.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

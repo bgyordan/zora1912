@@ -1,0 +1,8 @@
+title: Екип
+slug: ekip
+description: Ръководството на Народно читалище „Зора-1912“.
+hero:
+  label: За нас
+  title: Нашият *екип*
+sections:
+  - type: team
