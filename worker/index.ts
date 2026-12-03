@@ -175,7 +175,10 @@ const SESSION_TTL = 30 * DAY;
 const hex = (b: ArrayBuffer | Uint8Array) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join('');
 const randomHex = (n: number) => hex(crypto.getRandomValues(new Uint8Array(n)));
 const sessionCookie = (sid: string) => `${SESSION}=${sid}; Path=/api; HttpOnly; Secure; SameSite=Lax; Max-Age=${SESSION_TTL}`;
+// Вход с потребителско име (напр. galina) или с имейл – и двете се пазят с малки букви.
 const normEmail = (e: unknown) => clean(e, 200).toLowerCase().replace(/\s/g, '');
+const validLogin = (l: string) => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(l) || /^[\p{L}\p{N}._-]{3,40}$/u.test(l);
+const gitEmail = (l: string) => (l.includes('@') ? l : `${l}@users.zora-1912.com`);
 
 async function newSession(env: Env, s: Sess) {
   const sid = randomHex(32);
@@ -223,7 +226,7 @@ async function adminApi(request: Request, env: Env, pathname: string): Promise<R
     const ok = !!u && sameString(await hashPassword(password, u.salt), u.hash);
     if (!ok || !u) {
       await kv.put(failKey, String(fails + 1), { expirationTtl: 900 });
-      return json({ error: 'Грешен имейл или парола.' }, 401);
+      return json({ error: 'Грешно потребителско име или парола.' }, 401);
     }
     await kv.delete(failKey);
     u.prevLogin = u.lastLogin; u.lastLogin = Date.now();
@@ -308,7 +311,7 @@ async function adminApi(request: Request, env: Env, pathname: string): Promise<R
     if (request.method === 'POST') {
       const b = await body();
       const email = normEmail(b.email);
-      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return json({ error: 'Невалиден имейл.' }, 400);
+      if (!validLogin(email)) return json({ error: 'Потребителското име трябва да е поне 3 знака (букви, цифри, точка, тире), или да е имейл.' }, 400);
       const name = clean(b.name, 80).replace(/\n/g, ' ') || email;
       const existing = (await kv.get(`user:${email}`, 'json')) as User | null;
       const pw = String(b.password ?? '');
@@ -351,7 +354,7 @@ async function adminApi(request: Request, env: Env, pathname: string): Promise<R
       // Record who made the change.
       const b = JSON.parse(reqBody || '{}');
       b.message = `${b.message || 'Промяна'} (${sess.name})`;
-      b.author = { name: sess.name, email: sess.email };
+      b.author = { name: sess.name, email: gitEmail(sess.email) };
       reqBody = JSON.stringify(b);
     }
   }
