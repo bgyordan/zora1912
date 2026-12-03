@@ -19,10 +19,12 @@ const SESSION = 'zora_session';
 const getCookie = (req: Request, name: string) =>
   new RegExp(`(?:^|;\\s*)${name}=([^;]+)`).exec(req.headers.get('Cookie') || '')?.[1];
 
+const esc = (t: string) => t.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c] as string));
+
 const page = (origin: string, status: 'success' | 'error', content: Record<string, string>) => {
   const msg = `authorization:github:${status}:${JSON.stringify(content)}`;
   return new Response(
-    `<!doctype html><html><body><p>${status === 'success' ? 'Влизане…' : 'Грешка при влизане.'}</p><script>
+    `<!doctype html><html lang="bg"><meta charset="utf-8"><body style="font-family:system-ui;padding:2rem"><p>${status === 'success' ? 'Влизане…' : 'Грешка при влизане: ' + esc(content.error || 'неизвестна причина') + '.'}</p>${status === 'error' ? '<p><a href="/admin/">Обратно към админ панела</a></p>' : ''}<script>
 (() => {
   const origin = ${JSON.stringify(origin)};
   const msg = ${JSON.stringify(msg)};
@@ -68,7 +70,7 @@ async function callback(request: Request, env: Env): Promise<Response> {
   const cookie = request.headers.get('Cookie') || '';
   const saved = /(?:^|;\s*)cms_oauth_state=(s?[a-f0-9]+)/.exec(cookie)?.[1];
   if (!code || !state || !saved || state !== saved) {
-    return page(url.origin, 'error', { provider: 'github', error: 'Invalid OAuth state' });
+    return page(url.origin, 'error', { provider: 'github', error: 'изтекла или чужда сесия – отворете /admin/ и опитайте пак от същия адрес' });
   }
   const r = await fetch('https://github.com/login/oauth/access_token', {
     method: 'POST',
@@ -76,7 +78,7 @@ async function callback(request: Request, env: Env): Promise<Response> {
     body: JSON.stringify({ client_id: env.GITHUB_CLIENT_ID, client_secret: env.GITHUB_CLIENT_SECRET, code, redirect_uri: `${url.origin}/api/callback` }),
   });
   const j = (await r.json().catch(() => ({}))) as { access_token?: string; error_description?: string };
-  if (!j.access_token) return page(url.origin, 'error', { provider: 'github', error: j.error_description || 'Token exchange failed' });
+  if (!j.access_token) return page(url.origin, 'error', { provider: 'github', error: !env.GITHUB_CLIENT_SECRET ? 'липсва GITHUB_CLIENT_SECRET в настройките на Worker-а' : (j.error_description || 'GitHub не върна ключ за достъп') });
   if (state.startsWith('s')) {
     if (!env.USERS) return new Response('USERS KV is not configured', { status: 500 });
     const repo = env.REPO || 'bgyordan/zora1912';
