@@ -1,0 +1,983 @@
+[
+ {
+  "id": 1160,
+  "date": "2026-05-19T11:54:48",
+  "date_gmt": "2026-05-19T11:54:48",
+  "guid": {
+   "rendered": "https://zora-1912.com/wp-content/uploads/2026/05/Декларации_частни_интереси_НЧ_Зора_1912_финален.pdf"
+  },
+  "modified": "2026-05-19T11:54:48",
+  "modified_gmt": "2026-05-19T11:54:48",
+  "slug": "%d0%b4%d0%b5%d0%ba%d0%bb%d0%b0%d1%80%d0%b0%d1%86%d0%b8%d0%b8_%d1%87%d0%b0%d1%81%d1%82%d0%bd%d0%b8_%d0%b8%d0%bd%d1%82%d0%b5%d1%80%d0%b5%d1%81%d0%b8_%d0%bd%d1%87_%d0%b7%d0%be%d1%80%d0%b0_1912_%d1%84",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://zora-1912.com/%d0%b4%d0%b5%d0%ba%d0%bb%d0%b0%d1%80%d0%b0%d1%86%d0%b8%d0%b8_%d1%87%d0%b0%d1%81%d1%82%d0%bd%d0%b8_%d0%b8%d0%bd%d1%82%d0%b5%d1%80%d0%b5%d1%81%d0%b8_%d0%bd%d1%87_%d0%b7%d0%be%d1%80%d0%b0_1912_%d1%84/",
+  "title": {
+   "rendered": "Декларации_частни_интереси_НЧ_Зора_1912_финален"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": [],
+  "class_list": [
+   "post-1160",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://zora-1912.com/wp-content/uploads/2026/05/Декларации_частни_интереси_НЧ_Зора_1912_финален.pdf'>Декларации_частни_интереси_НЧ_Зора_1912_финален</a></p>\n"
+  },
+  "caption": {
+   "rendered": "<p>Декларации_частни_интереси_НЧ_Зора_1912_финален</p>\n"
+  },
+  "alt_text": "",
+  "media_type": "file",
+  "mime_type": "application/pdf",
+  "media_details": {
+   "filesize": 7126532,
+   "sizes": {}
+  },
+  "post": null,
+  "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/Декларации_частни_интереси_НЧ_Зора_1912_финален.pdf",
+  "filename": "Декларации_частни_интереси_НЧ_Зора_1912_финален.pdf",
+  "filesize": 7126532,
+  "_links": {
+   "self": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/media/1160",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://zora-1912.com/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://zora-1912.com/wp-json/wp/v2/comments?post=1160"
+    }
+   ]
+  }
+ },
+ {
+  "id": 1157,
+  "date": "2026-05-19T11:29:27",
+  "date_gmt": "2026-05-19T11:29:27",
+  "guid": {
+   "rendered": "https://zora-1912.com/wp-content/uploads/2026/05/Декларации_частни_интереси_НЧ_Зора_1912_пълен.pdf"
+  },
+  "modified": "2026-05-19T11:29:27",
+  "modified_gmt": "2026-05-19T11:29:27",
+  "slug": "%d0%b4%d0%b5%d0%ba%d0%bb%d0%b0%d1%80%d0%b0%d1%86%d0%b8%d0%b8_%d1%87%d0%b0%d1%81%d1%82%d0%bd%d0%b8_%d0%b8%d0%bd%d1%82%d0%b5%d1%80%d0%b5%d1%81%d0%b8_%d0%bd%d1%87_%d0%b7%d0%be%d1%80%d0%b0_1912_%d0%bf",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://zora-1912.com/%d0%b4%d0%b5%d0%ba%d0%bb%d0%b0%d1%80%d0%b0%d1%86%d0%b8%d0%b8_%d1%87%d0%b0%d1%81%d1%82%d0%bd%d0%b8_%d0%b8%d0%bd%d1%82%d0%b5%d1%80%d0%b5%d1%81%d0%b8_%d0%bd%d1%87_%d0%b7%d0%be%d1%80%d0%b0_1912_%d0%bf/",
+  "title": {
+   "rendered": "Декларации_частни_интереси_НЧ_Зора_1912_пълен"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": [],
+  "class_list": [
+   "post-1157",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://zora-1912.com/wp-content/uploads/2026/05/Декларации_частни_интереси_НЧ_Зора_1912_пълен.pdf'>Декларации_частни_интереси_НЧ_Зора_1912_пълен</a></p>\n"
+  },
+  "caption": {
+   "rendered": "<p>Декларации_частни_интереси_НЧ_Зора_1912_пълен</p>\n"
+  },
+  "alt_text": "",
+  "media_type": "file",
+  "mime_type": "application/pdf",
+  "media_details": {
+   "filesize": 7126532,
+   "sizes": {}
+  },
+  "post": null,
+  "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/Декларации_частни_интереси_НЧ_Зора_1912_пълен.pdf",
+  "filename": "Декларации_частни_интереси_НЧ_Зора_1912_пълен.pdf",
+  "filesize": 7126532,
+  "_links": {
+   "self": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/media/1157",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://zora-1912.com/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://zora-1912.com/wp-json/wp/v2/comments?post=1157"
+    }
+   ]
+  }
+ },
+ {
+  "id": 1156,
+  "date": "2026-05-19T11:29:22",
+  "date_gmt": "2026-05-19T11:29:22",
+  "guid": {
+   "rendered": "https://zora-1912.com/wp-content/uploads/2026/05/Декларации_частни_интереси_НЧ_Зора_1912.pdf"
+  },
+  "modified": "2026-05-19T11:29:22",
+  "modified_gmt": "2026-05-19T11:29:22",
+  "slug": "%d0%b4%d0%b5%d0%ba%d0%bb%d0%b0%d1%80%d0%b0%d1%86%d0%b8%d0%b8_%d1%87%d0%b0%d1%81%d1%82%d0%bd%d0%b8_%d0%b8%d0%bd%d1%82%d0%b5%d1%80%d0%b5%d1%81%d0%b8_%d0%bd%d1%87_%d0%b7%d0%be%d1%80%d0%b0_1912",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://zora-1912.com/%d0%b4%d0%b5%d0%ba%d0%bb%d0%b0%d1%80%d0%b0%d1%86%d0%b8%d0%b8_%d1%87%d0%b0%d1%81%d1%82%d0%bd%d0%b8_%d0%b8%d0%bd%d1%82%d0%b5%d1%80%d0%b5%d1%81%d0%b8_%d0%bd%d1%87_%d0%b7%d0%be%d1%80%d0%b0_1912/",
+  "title": {
+   "rendered": "Декларации_частни_интереси_НЧ_Зора_1912"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": [],
+  "class_list": [
+   "post-1156",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://zora-1912.com/wp-content/uploads/2026/05/Декларации_частни_интереси_НЧ_Зора_1912.pdf'>Декларации_частни_интереси_НЧ_Зора_1912</a></p>\n"
+  },
+  "caption": {
+   "rendered": "<p>Декларации_частни_интереси_НЧ_Зора_1912</p>\n"
+  },
+  "alt_text": "",
+  "media_type": "file",
+  "mime_type": "application/pdf",
+  "media_details": {
+   "filesize": 3561489,
+   "sizes": {}
+  },
+  "post": null,
+  "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/Декларации_частни_интереси_НЧ_Зора_1912.pdf",
+  "filename": "Декларации_частни_интереси_НЧ_Зора_1912.pdf",
+  "filesize": 3561489,
+  "_links": {
+   "self": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/media/1156",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://zora-1912.com/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://zora-1912.com/wp-json/wp/v2/comments?post=1156"
+    }
+   ]
+  }
+ },
+ {
+  "id": 1099,
+  "date": "2026-05-18T13:26:55",
+  "date_gmt": "2026-05-18T13:26:55",
+  "guid": {
+   "rendered": "https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-removebg-preview.png"
+  },
+  "modified": "2026-05-18T13:26:55",
+  "modified_gmt": "2026-05-18T13:26:55",
+  "slug": "gemini_generated_image_xptvnxxptvnxxptv-scaled-removebg-preview",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://zora-1912.com/gemini_generated_image_xptvnxxptvnxxptv-scaled-removebg-preview/",
+  "title": {
+   "rendered": "Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-removebg-preview"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": [],
+  "class_list": [
+   "post-1099",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-removebg-preview.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"164\" src=\"https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-removebg-preview-300x164.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-removebg-preview-300x164.png 300w, https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-removebg-preview.png 677w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/png",
+  "media_details": {
+   "width": 677,
+   "height": 369,
+   "file": "2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-removebg-preview.png",
+   "filesize": 287303,
+   "sizes": {
+    "medium": {
+     "file": "Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-removebg-preview-300x164.png",
+     "width": 300,
+     "height": 164,
+     "filesize": 57848,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-removebg-preview-300x164.png"
+    },
+    "thumbnail": {
+     "file": "Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-removebg-preview-150x150.png",
+     "width": 150,
+     "height": 150,
+     "filesize": 48857,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-removebg-preview-150x150.png"
+    },
+    "full": {
+     "file": "Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-removebg-preview.png",
+     "width": 677,
+     "height": 369,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-removebg-preview.png"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": []
+   }
+  },
+  "post": null,
+  "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-removebg-preview.png",
+  "filename": "Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-removebg-preview.png",
+  "filesize": 287303,
+  "_links": {
+   "self": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/media/1099",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://zora-1912.com/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://zora-1912.com/wp-json/wp/v2/comments?post=1099"
+    }
+   ]
+  }
+ },
+ {
+  "id": 1097,
+  "date": "2026-05-18T13:17:18",
+  "date_gmt": "2026-05-18T13:17:18",
+  "guid": {
+   "rendered": "https://zora-1912.com/wp-content/uploads/2026/05/logo_chitalishte_zora_transparent-2.png"
+  },
+  "modified": "2026-05-18T13:17:18",
+  "modified_gmt": "2026-05-18T13:17:18",
+  "slug": "logo_chitalishte_zora_transparent-2",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://zora-1912.com/logo_chitalishte_zora_transparent-2/",
+  "title": {
+   "rendered": "logo_chitalishte_zora_transparent (2)"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": [],
+  "class_list": [
+   "post-1097",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://zora-1912.com/wp-content/uploads/2026/05/logo_chitalishte_zora_transparent-2.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"https://zora-1912.com/wp-content/uploads/2026/05/logo_chitalishte_zora_transparent-2-300x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://zora-1912.com/wp-content/uploads/2026/05/logo_chitalishte_zora_transparent-2-300x300.png 300w, https://zora-1912.com/wp-content/uploads/2026/05/logo_chitalishte_zora_transparent-2-1024x1024.png 1024w, https://zora-1912.com/wp-content/uploads/2026/05/logo_chitalishte_zora_transparent-2-150x150.png 150w, https://zora-1912.com/wp-content/uploads/2026/05/logo_chitalishte_zora_transparent-2-768x768.png 768w, https://zora-1912.com/wp-content/uploads/2026/05/logo_chitalishte_zora_transparent-2.png 1318w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/png",
+  "media_details": {
+   "width": 1318,
+   "height": 1318,
+   "file": "2026/05/logo_chitalishte_zora_transparent-2.png",
+   "filesize": 2810822,
+   "sizes": {
+    "medium": {
+     "file": "logo_chitalishte_zora_transparent-2-300x300.png",
+     "width": 300,
+     "height": 300,
+     "filesize": 156878,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/logo_chitalishte_zora_transparent-2-300x300.png"
+    },
+    "large": {
+     "file": "logo_chitalishte_zora_transparent-2-1024x1024.png",
+     "width": 1024,
+     "height": 1024,
+     "filesize": 1327019,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/logo_chitalishte_zora_transparent-2-1024x1024.png"
+    },
+    "thumbnail": {
+     "file": "logo_chitalishte_zora_transparent-2-150x150.png",
+     "width": 150,
+     "height": 150,
+     "filesize": 48211,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/logo_chitalishte_zora_transparent-2-150x150.png"
+    },
+    "medium_large": {
+     "file": "logo_chitalishte_zora_transparent-2-768x768.png",
+     "width": 768,
+     "height": 768,
+     "filesize": 802849,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/logo_chitalishte_zora_transparent-2-768x768.png"
+    },
+    "full": {
+     "file": "logo_chitalishte_zora_transparent-2.png",
+     "width": 1318,
+     "height": 1318,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/logo_chitalishte_zora_transparent-2.png"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": []
+   }
+  },
+  "post": null,
+  "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/logo_chitalishte_zora_transparent-2.png",
+  "filename": "logo_chitalishte_zora_transparent-2.png",
+  "filesize": 2810822,
+  "_links": {
+   "self": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/media/1097",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://zora-1912.com/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://zora-1912.com/wp-json/wp/v2/comments?post=1097"
+    }
+   ]
+  }
+ },
+ {
+  "id": 1042,
+  "date": "2026-05-18T07:37:10",
+  "date_gmt": "2026-05-18T07:37:10",
+  "guid": {
+   "rendered": "https://zora-1912.com/wp-content/uploads/2026/05/zora_front_1.jpg"
+  },
+  "modified": "2026-05-18T07:37:10",
+  "modified_gmt": "2026-05-18T07:37:10",
+  "slug": "zora_front_1",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://zora-1912.com/zora_front_1/",
+  "title": {
+   "rendered": "zora_front_1"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": [],
+  "class_list": [
+   "post-1042",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://zora-1912.com/wp-content/uploads/2026/05/zora_front_1.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"225\" src=\"https://zora-1912.com/wp-content/uploads/2026/05/zora_front_1-300x225.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://zora-1912.com/wp-content/uploads/2026/05/zora_front_1-300x225.jpg 300w, https://zora-1912.com/wp-content/uploads/2026/05/zora_front_1-1024x768.jpg 1024w, https://zora-1912.com/wp-content/uploads/2026/05/zora_front_1-768x576.jpg 768w, https://zora-1912.com/wp-content/uploads/2026/05/zora_front_1-1536x1152.jpg 1536w, https://zora-1912.com/wp-content/uploads/2026/05/zora_front_1.jpg 1600w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 1600,
+   "height": 1200,
+   "file": "2026/05/zora_front_1.jpg",
+   "filesize": 253442,
+   "sizes": {
+    "medium": {
+     "file": "zora_front_1-300x225.jpg",
+     "width": 300,
+     "height": 225,
+     "filesize": 18453,
+     "mime_type": "image/jpeg",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/zora_front_1-300x225.jpg"
+    },
+    "large": {
+     "file": "zora_front_1-1024x768.jpg",
+     "width": 1024,
+     "height": 768,
+     "filesize": 188755,
+     "mime_type": "image/jpeg",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/zora_front_1-1024x768.jpg"
+    },
+    "thumbnail": {
+     "file": "zora_front_1-150x150.jpg",
+     "width": 150,
+     "height": 150,
+     "filesize": 7119,
+     "mime_type": "image/jpeg",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/zora_front_1-150x150.jpg"
+    },
+    "medium_large": {
+     "file": "zora_front_1-768x576.jpg",
+     "width": 768,
+     "height": 576,
+     "filesize": 109688,
+     "mime_type": "image/jpeg",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/zora_front_1-768x576.jpg"
+    },
+    "1536x1536": {
+     "file": "zora_front_1-1536x1152.jpg",
+     "width": 1536,
+     "height": 1152,
+     "filesize": 381043,
+     "mime_type": "image/jpeg",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/zora_front_1-1536x1152.jpg"
+    },
+    "full": {
+     "file": "zora_front_1.jpg",
+     "width": 1600,
+     "height": 1200,
+     "mime_type": "image/jpeg",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/zora_front_1.jpg"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": []
+   }
+  },
+  "post": null,
+  "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/zora_front_1.jpg",
+  "filename": "zora_front_1.jpg",
+  "filesize": 253442,
+  "_links": {
+   "self": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/media/1042",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://zora-1912.com/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://zora-1912.com/wp-json/wp/v2/comments?post=1042"
+    }
+   ]
+  }
+ },
+ {
+  "id": 1023,
+  "date": "2026-05-17T20:38:15",
+  "date_gmt": "2026-05-17T20:38:15",
+  "guid": {
+   "rendered": "https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1.png"
+  },
+  "modified": "2026-05-17T20:38:15",
+  "modified_gmt": "2026-05-17T20:38:15",
+  "slug": "gemini_generated_image_xptvnxxptvnxxptv-2",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://zora-1912.com/gemini_generated_image_xptvnxxptvnxxptv/gemini_generated_image_xptvnxxptvnxxptv-2/",
+  "title": {
+   "rendered": "Gemini_Generated_Image_xptvnxxptvnxxptv"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": [],
+  "class_list": [
+   "post-1023",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-300x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-300x300.png 300w, https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-150x150.png 150w, https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-270x270.png 270w, https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-192x192.png 192w, https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-180x180.png 180w, https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-32x32.png 32w, https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1.png 512w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n<p>https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1.png</p>\n"
+  },
+  "caption": {
+   "rendered": "<p>https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1.png</p>\n"
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/png",
+  "media_details": {
+   "width": 512,
+   "height": 512,
+   "file": "2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1.png",
+   "filesize": 435495,
+   "sizes": {
+    "medium": {
+     "file": "cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-300x300.png",
+     "width": 300,
+     "height": 300,
+     "filesize": 175645,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-300x300.png"
+    },
+    "thumbnail": {
+     "file": "cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-150x150.png",
+     "width": 150,
+     "height": 150,
+     "filesize": 55587,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-150x150.png"
+    },
+    "site_icon-270": {
+     "file": "cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-270x270.png",
+     "width": 270,
+     "height": 270,
+     "filesize": 147235,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-270x270.png"
+    },
+    "site_icon-192": {
+     "file": "cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-192x192.png",
+     "width": 192,
+     "height": 192,
+     "filesize": 83631,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-192x192.png"
+    },
+    "site_icon-180": {
+     "file": "cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-180x180.png",
+     "width": 180,
+     "height": 180,
+     "filesize": 74751,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-180x180.png"
+    },
+    "site_icon-32": {
+     "file": "cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-32x32.png",
+     "width": 32,
+     "height": 32,
+     "filesize": 3160,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1-32x32.png"
+    },
+    "full": {
+     "file": "cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1.png",
+     "width": 512,
+     "height": 512,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1.png"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": []
+   }
+  },
+  "post": 975,
+  "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1.png",
+  "filename": "cropped-Gemini_Generated_Image_xptvnxxptvnxxptv-scaled-1.png",
+  "filesize": 435495,
+  "_links": {
+   "self": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/media/1023",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://zora-1912.com/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://zora-1912.com/wp-json/wp/v2/comments?post=1023"
+    }
+   ],
+   "wp:attached-to": [
+    {
+     "embeddable": true,
+     "post_type": "attachment",
+     "id": 975,
+     "href": "https://zora-1912.com/wp-json/wp/v2/media/975"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 975,
+  "date": "2026-05-17T20:10:19",
+  "date_gmt": "2026-05-17T20:10:19",
+  "guid": {
+   "rendered": "https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv.png"
+  },
+  "modified": "2026-05-17T20:10:19",
+  "modified_gmt": "2026-05-17T20:10:19",
+  "slug": "gemini_generated_image_xptvnxxptvnxxptv",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://zora-1912.com/gemini_generated_image_xptvnxxptvnxxptv/",
+  "title": {
+   "rendered": "Gemini_Generated_Image_xptvnxxptvnxxptv"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": [],
+  "class_list": [
+   "post-975",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "has_video": false,
+  "description": {
+   "rendered": "<p class=\"attachment\"><a href='https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-scaled.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"164\" src=\"https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-300x164.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-300x164.png 300w, https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-1024x559.png 1024w, https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-768x419.png 768w, https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-1536x838.png 1536w, https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-2048x1117.png 2048w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/png",
+  "media_details": {
+   "width": 2560,
+   "height": 1396,
+   "file": "2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-scaled.png",
+   "filesize": 3864564,
+   "sizes": {
+    "medium": {
+     "file": "Gemini_Generated_Image_xptvnxxptvnxxptv-300x164.png",
+     "width": 300,
+     "height": 164,
+     "filesize": 89578,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-300x164.png"
+    },
+    "large": {
+     "file": "Gemini_Generated_Image_xptvnxxptvnxxptv-1024x559.png",
+     "width": 1024,
+     "height": 559,
+     "filesize": 746360,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-1024x559.png"
+    },
+    "thumbnail": {
+     "file": "Gemini_Generated_Image_xptvnxxptvnxxptv-150x150.png",
+     "width": 150,
+     "height": 150,
+     "filesize": 54963,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-150x150.png"
+    },
+    "medium_large": {
+     "file": "Gemini_Generated_Image_xptvnxxptvnxxptv-768x419.png",
+     "width": 768,
+     "height": 419,
+     "filesize": 450972,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-768x419.png"
+    },
+    "1536x1536": {
+     "file": "Gemini_Generated_Image_xptvnxxptvnxxptv-1536x838.png",
+     "width": 1536,
+     "height": 838,
+     "filesize": 1545983,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-1536x838.png"
+    },
+    "2048x2048": {
+     "file": "Gemini_Generated_Image_xptvnxxptvnxxptv-2048x1117.png",
+     "width": 2048,
+     "height": 1117,
+     "filesize": 2604128,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-2048x1117.png"
+    },
+    "full": {
+     "file": "Gemini_Generated_Image_xptvnxxptvnxxptv-scaled.png",
+     "width": 2560,
+     "height": 1396,
+     "mime_type": "image/png",
+     "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-scaled.png"
+    }
+   },
+   "image_meta": {
+    "aperture": "0",
+    "credit": "",
+    "camera": "",
+    "caption": "",
+    "created_timestamp": "0",
+    "copyright": "",
+    "focal_length": "0",
+    "iso": "0",
+    "shutter_speed": "0",
+    "title": "",
+    "orientation": "0",
+    "keywords": []
+   },
+   "original_image": "Gemini_Generated_Image_xptvnxxptvnxxptv.png"
+  },
+  "post": null,
+  "source_url": "https://zora-1912.com/wp-content/uploads/2026/05/Gemini_Generated_Image_xptvnxxptvnxxptv-scaled.png",
+  "filename": "Gemini_Generated_Image_xptvnxxptvnxxptv.png",
+  "filesize": 3864564,
+  "_links": {
+   "self": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/media/975",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/media"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://zora-1912.com/wp-json/wp/v2/types/attachment"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://zora-1912.com/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://zora-1912.com/wp-json/wp/v2/comments?post=975"
+    }
+   ]
+  }
+ }
+]
