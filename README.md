@@ -52,8 +52,8 @@ npx wrangler dev   # сайтът + /api (формата и входа) лока
 3. **Собствен адрес:** в Worker-а `zora1912-site` → *Settings* → *Domains & Routes* → добавете
    `zora-1912.com` и `www.zora-1912.com`. Старите A записи към Суперхостинг се махат.
 4. **Форма за контакт:** Cloudflare → `zora-1912.com` → *Email* → *Email Routing* → включете го и добавете
-   `zora_chernevo@abv.bg` като destination address (потвърждава се с писмо в пощата). После разкоментирайте
-   реда `send_email` в `wrangler.jsonc`. Дотогава формата отговаря „Формата още не е настроена“.
+   `zora_chernevo@abv.bg` като destination address (потвърждава се с писмо в пощата). Редът `send_email`
+   в `wrangler.jsonc` е включен; докато адресът не е потвърден, писмата от формата не се изпращат.
 5. **Разширен панел** (`/admin/pro/`, по желание): GitHub OAuth App с callback
    `https://zora-1912.com/api/callback`, а `GITHUB_CLIENT_ID` и `GITHUB_CLIENT_SECRET` – като Secrets в Worker-а.
 
