@@ -6,6 +6,7 @@ OUT = 'export'
 UA = {'User-Agent': 'Mozilla/5.0 (zora-export)'}
 os.makedirs(OUT, exist_ok=True)
 def get(url, binary=False):
+    url = urllib.parse.quote(url, safe=':/?&=%#+,;@~')
     for i in range(4):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
