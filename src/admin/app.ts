@@ -558,7 +558,7 @@ async function route() {
 
 function loginView(noAccess?: string) {
   root.innerHTML = '';
-  const email = h('input', { type: 'email', autocomplete: 'username', required: true, placeholder: 'name@example.com' });
+  const email = h('input', { type: 'text', autocomplete: 'username', autocapitalize: 'none', spellcheck: 'false', required: true, placeholder: 'напр. galina' });
   const pass = h('input', { type: 'password', autocomplete: 'current-password', required: true });
   const msg = h('p', { class: 'err', hidden: true });
   const submit = h('button', { class: 'btn big', type: 'submit' }, 'Вход');
@@ -569,7 +569,7 @@ function loginView(noAccess?: string) {
     if (err === '') { location.reload(); return; }
     msg.textContent = err || 'Входът не успя. Опитайте пак.'; msg.hidden = false;
   } },
-    h('div', { class: 'field' }, h('label', { class: 'flabel' }, 'Имейл'), email),
+    h('div', { class: 'field' }, h('label', { class: 'flabel' }, 'Потребителско име'), email),
     h('div', { class: 'field' }, h('label', { class: 'flabel' }, 'Парола'), pass),
     msg, submit,
   );
@@ -579,7 +579,7 @@ function loginView(noAccess?: string) {
       h('h1', null, 'Админ панел'),
       noAccess
         ? h('p', { class: 'err' }, `Профилът „${noAccess}“ няма права да редактира сайта.`)
-        : h('p', null, 'Влезте с имейла и паролата, които сте получили.'),
+        : h('p', null, 'Влезте с потребителското име и паролата, които сте получили.'),
       form,
       h('p', { class: 'login-alt' }, 'Забравена парола? Обърнете се към администратора.'),
       h('a', { class: 'login-gh', href: '/api/auth?mode=session' }, 'Вход за администратор с GitHub'),
@@ -598,7 +598,7 @@ async function usersView() {
   const listEl = h('div', { class: 'list' }, h('div', { class: 'loading-row' }, h('span', { class: 'spin' }), ' Зареждане…'));
   const saverEl = h('div', { class: 'muted small-note' });
   const name = h('input', { type: 'text', placeholder: 'Мария Иванова' });
-  const email = h('input', { type: 'email', placeholder: 'maria@example.com' });
+  const email = h('input', { type: 'text', autocapitalize: 'none', spellcheck: 'false', placeholder: 'galina' });
   const pass = h('input', { type: 'text', value: genPassword() });
   const admin = h('input', { type: 'checkbox' });
   const add = h('button', { class: 'btn', type: 'submit' }, 'Добави служител');
@@ -610,7 +610,7 @@ async function usersView() {
       await api.saveUser(u);
       done.innerHTML = '';
       done.append(h('b', null, 'Готово. Изпратете на служителя:'),
-        h('pre', null, `Адрес: ${location.origin}/admin/\nИмейл: ${u.email}\nПарола: ${u.password}`),
+        h('pre', null, `Адрес: ${location.origin}/admin/\nПотребител: ${u.email}\nПарола: ${u.password}`),
         h('small', null, 'Паролата не се пази никъде видимо. Служителят може да я смени след като влезе.'));
       done.hidden = false;
       name.value = ''; email.value = ''; pass.value = genPassword(); admin.checked = false;
@@ -618,14 +618,14 @@ async function usersView() {
     });
   } },
     h('div', { class: 'field' }, h('label', { class: 'flabel' }, 'Име'), name),
-    h('div', { class: 'field' }, h('label', { class: 'flabel' }, 'Имейл'), email),
+    h('div', { class: 'field' }, h('label', { class: 'flabel' }, 'Потребителско име'), h('div', { class: 'hint' }, 'С него служителят влиза. Латиница или кирилица, без интервали – напр. galina. Може и имейл.'), email),
     h('div', { class: 'field' }, h('label', { class: 'flabel' }, 'Начална парола'), h('div', { class: 'row' }, pass,
       h('button', { type: 'button', class: 'btn ghost small', onclick: () => { pass.value = genPassword(); } }, 'Нова'))),
     h('label', { class: 'check' }, admin, h('span', null, 'Може да добавя и други служители')),
     add,
   );
   shell('Служители', back('#/', 'Начало'),
-    h('p', { class: 'lead' }, 'Хората тук влизат с имейл и парола и могат да редактират всичко в сайта.'),
+    h('p', { class: 'lead' }, 'Хората тук влизат с потребителско име и парола и могат да редактират всичко в сайта.'),
     h('div', { class: 'editor-grid' },
       h('div', null, listEl, saverEl),
       h('aside', { class: 'side' }, h('div', { class: 'card' }, h('h2', null, 'Нов служител'), form), done),
