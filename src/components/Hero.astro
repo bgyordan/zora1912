@@ -4,29 +4,25 @@ const { hero } = Astro.props;
 const isImage = hero.style === 'image' && hero.image;
 ---
 {isImage ? (
-  <section class="hero-img">
-    <img class="hero-bg" src={hero.image} alt="" fetchpriority="high" />
-    <div class="hero-shade" aria-hidden="true"></div>
-    <div class="hero-line" aria-hidden="true"></div>
-    <div class="wrap hero-img-in">
-      <div class="hero-left">
-        {hero.label && <div class="label">{hero.label}</div>}
+  <>
+  <section class="sh-hero">
+    <img class="sh-ghost" src="/img/sh/star_line.svg" alt="" aria-hidden="true" />
+    <div class="wrap sh-hero-in">
+      <div class="sh-hero-text">
+        {hero.label && <p class="sh-kick"><img src="/img/sh/star_red.svg" alt="" aria-hidden="true" />{hero.label}</p>}
         <h1 set:html={accent(hero.title)} />
         {hero.text && <div class="hero-text" set:html={md(hero.text)} />}
         {hero.buttons && <div class="btns">{hero.buttons.map((b) => <a class={b.outline ? 'btn ghost' : 'btn'} href={b.link}>{b.text}</a>)}</div>}
       </div>
-      {hero.links && (
-        <div class="hero-links">
-          {hero.links.map((l) => (
-            <a href={l.link} class="glass"><strong>{l.title}</strong><span>{l.text}</span><i aria-hidden="true">→</i></a>
-          ))}
-        </div>
-      )}
+      <figure class="sh-frame">
+        <img class="sh-photo" src={hero.image} alt={hero.subtitle || ''} fetchpriority="high" />
+        <img class="sh-corner" src="/img/sh/star.svg" alt="" aria-hidden="true" />
+        {hero.subtitle && <figcaption>{hero.subtitle}</figcaption>}
+      </figure>
     </div>
-    {hero.stats && (
-      <dl class="hero-stats"><div class="wrap">{hero.stats.map((s) => <div><dt>{s.label}</dt><dd>{s.value}</dd></div>)}</div></dl>
-    )}
   </section>
+  <div class="sh-band" aria-hidden="true"></div>
+  </>
 ) : (
   <section class="hero">
     <div class="wrap hero-grid">
