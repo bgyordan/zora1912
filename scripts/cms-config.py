@@ -60,7 +60,7 @@ page_fields = [
   s('title', 'Заглавие (в менюто и раздела на браузъра)'),
   opt(t('description', 'Описание за Google (до 160 знака)')),
   {'name': 'hero', 'label': 'Горна част (заглавие)', 'widget': 'object', 'collapsed': False, 'fields': [
-    opt(s('label', 'Малък надпис')), s('title', 'Голямо заглавие', hint=TITLE_HINT), opt(s('subtitle', 'Подзаглавие')),
+    opt(s('label', 'Малък надпис')), s('title', 'Голямо заглавие', hint=TITLE_HINT), opt(s('subtitle', 'Подзаглавие (на началната страница – надпис под снимката)')),
     opt(mdw('text', 'Текст')), opt(s('watermark', 'Голям блед надпис на фона')),
     {'name': 'style', 'label': 'Вид', 'widget': 'select', 'required': False, 'options': [{'label': 'Светъл', 'value': 'plain'}, {'label': 'Голяма снимка', 'value': 'image'}]},
     img('image', 'Снимка (за вид „Голяма снимка“)'),

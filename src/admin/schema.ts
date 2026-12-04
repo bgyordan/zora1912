@@ -95,7 +95,7 @@ export const SECTION_TYPES: Record<string, { name: string; icon: string; desc: s
 export const HERO_FIELDS: Field[] = [
   { key: 'label', label: 'Малък надпис над заглавието', type: 'text' },
   { key: 'title', label: 'Голямо заглавие', type: 'text', hint: TITLE_HINT, big: true },
-  { key: 'subtitle', label: 'Подзаглавие', type: 'text' },
+  { key: 'subtitle', label: 'Подзаглавие (на началната страница – надпис под снимката)', type: 'text' },
   { key: 'text', label: 'Текст до заглавието', type: 'rich', small: true },
   { key: 'image', label: 'Голяма снимка на фона (само за началната страница)', type: 'image' },
   buttons,

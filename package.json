@@ -8,6 +8,8 @@
     "preview": "wrangler pages dev dist"
   },
   "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/onest": "^5.3.1",
     "@fontsource/sofia-sans": "^5.3.0",
     "@fontsource/sofia-sans-condensed": "^5.3.0",
     "astro": "^7.4.13",

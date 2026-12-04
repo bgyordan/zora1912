@@ -11,6 +11,7 @@ const team = (await getCollection('team')).sort((a, b) => a.data.order - b.data.
 const teamRendered = await Promise.all(team.map(async (t) => ({ t, Content: (await render(t)).Content })));
 const docs = (await getCollection('documents')).sort((a, b) => a.data.order - b.data.order);
 const events = (await getCollection('events')).sort((a, b) => +a.data.start - +b.data.start);
+const tones = ['#b3202f', '#1d2550', '#7a1f3d', '#2e5e46', '#8a5a12', '#4b3a7a'];
 const pad = (i: number) => String(i + 1).padStart(2, '0');
 const cats = [...new Set(posts.flatMap((p) => p.data.categories))];
 const isYear = (s: any) => s.type === 'text' && s.aside_big && !s.aside_title && !s.aside_items && !s.aside_note && !s.aside_contacts && !s.facts;
@@ -69,7 +70,7 @@ const lines = (t?: string) => (t || '').split('\n');
               const inner = (
                 <>
                   {s.style === 'numbered' && <span class="num">{pad(i)}</span>}
-                  {s.style === 'groups' && <span class="gicon" aria-hidden="true">{(it.title || '?').trim().charAt(0)}</span>}
+                  {s.style === 'groups' && <span class="gpanel" style={`--c:${tones[i % tones.length]}`} aria-hidden="true"><img src={`/img/sh/m${(i % 6) + 1}.svg`} alt="" /></span>}
                   {it.meta && <span class="meta">{it.meta}</span>}
                   {it.title && <h3>{it.title}</h3>}
                   {it.text && <p set:html={mdInline(it.text)} />}
